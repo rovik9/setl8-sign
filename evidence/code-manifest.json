@@ -1,0 +1,24 @@
+{
+  "scope": "Local tested source fingerprint; not an attestation",
+  "files": {
+    "package.json": "8b9a0b99c1e89e3c36cb54896baa24602fd496df2814d9a44b8a78a432170ee8",
+    "package-lock.json": "d6d8d1234c6057ec3a775fcdfedd1786e06ced2f5b31bb02a32a845da4020ea1",
+    ".node-version": "08062faf0d7a2d22f5d7933c50e975dd1527034275597be7c1b3b9fd2b9d079a",
+    "contracts/backend-v1.d.ts": "57ae73b92503f0792d310698a1a16c37fe5ac1d64c2eb614198d7182831da572",
+    "src/cli.mjs": "c26cbdaaed54813aa45f8fd6bcfd295a5a59be6649c0da59c2e5aa1313aff175",
+    "src/core.mjs": "549750e5cdf5386d3e0af68144aae053d1ee1b72ed9195cd01ece21006c7f4f4",
+    "src/fixture.mjs": "02a36b2cf72f66968e527e2b8a4d137047825c5b94b22cf678c9b80a6dc35dd9",
+    "src/message.mjs": "e5580fc84fb528752419c082aeb7c37a0a0db4f0c1e66e0503f77f4d48f5d34b",
+    "src/policy.mjs": "99eb19d594617cdee631c47bdb3dad995236c14d8c3732689ae23aef327e8685",
+    "src/sdk.mjs": "66cfb222f38baddd57efd30a85f06ff46578fa2dc7e3fe515f830e50f5c72b66",
+    "src/service.mjs": "45287208aabf5614d73c3ddd02f3919f43f56619b67ca114b23eb7522b67cc37",
+    "src/store.mjs": "2862326ab1f52d376865a1957be8cf166a276c55fe2d0f0bb6b34ba303b88f23",
+    "test/cli.test.mjs": "62d3a513e883fd4876fbfbb960f812e35998c3df593893995ce98ff7902a94b1",
+    "test/crash-worker.mjs": "9d37993397680c8281a3085db6b8d2fcb5916688f1617e21f658b6f38b7189a6",
+    "test/helpers.mjs": "36a18d8534001d7c807cfa46fc1f7f5b2e7a37734377c2b300f3f29dabdd82d2",
+    "test/message.test.mjs": "d97c85ec7023d29669360ce97107cd20fd20b5e653b35161cbd99fa6de0fd0e9",
+    "test/policy.test.mjs": "3a0d2bab91b36df515b7028d655c423eb06f7eb5b6fbf6b32bac02631954d0c5",
+    "test/storage.test.mjs": "1a77b65692799de3fb1d17814de29ae428e184fed404e5370b5158b4a3f146f4",
+    "tools/check.mjs": "dbbf6c5aaccdc849cdab9ee85b97494cd6dbb89e2d8ddfb948f0004552a96a2e"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "completed_campaign_reused": true,
+  "live_bridge_or_cargo_processes": false,
+  "new_campaign_runs_after_resume": 0,
+  "verified_executable_sha256": "be0eb75fce3f22e4d200ef2ad24c52c3e2312a12ac19518fb3967197fd11fd2c",
+  "dependency_files_rechecked": 36,
+  "own_cargo_intermediates_cleaned": true,
+  "cargo_clean_reported": "725 files, 134.1 MiB",
+  "fixture_stores_preserved": true
+}

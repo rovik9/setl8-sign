@@ -1,0 +1,212 @@
+> setl8-sign@0.1.0-dev.1 check
+> node tools/check.mjs && npm test
+
+{"syntax":"ok","sdk_local_evidence":"8f4f035f431dd384df779969980be99ae8176baa94c25b42767a810601d6bd4e","reviewed_production_release":false}
+
+> setl8-sign@0.1.0-dev.1 test
+> node --test test/*.test.mjs
+
+TAP version 13
+# (node:52243) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: CLI performs isolated inspection, operational decisions, pagination, audit verification and controlled shutdown
+ok 1 - CLI performs isolated inspection, operational decisions, pagination, audit verification and controlled shutdown
+  ---
+  duration_ms: 687.189
+  type: 'test'
+  ...
+# Subtest: CLI keeps fixture signatures out of normal responses and rejects a fixture database in operational mode
+ok 2 - CLI keeps fixture signatures out of normal responses and rejects a fixture database in operational mode
+  ---
+  duration_ms: 438.63325
+  type: 'test'
+  ...
+# Subtest: concurrent identical CLI requests produce one durable decision and one idempotent retry
+ok 3 - concurrent identical CLI requests produce one durable decision and one idempotent retry
+  ---
+  duration_ms: 185.980583
+  type: 'test'
+  ...
+# Subtest: CLI rejects oversized, duplicate-field and unsupported requests with bounded errors
+ok 4 - CLI rejects oversized, duplicate-field and unsupported requests with bounded errors
+  ---
+  duration_ms: 259.694
+  type: 'test'
+  ...
+# Subtest: stdin has an absolute deadline, and process signals report an unknown durable outcome
+ok 5 - stdin has an absolute deadline, and process signals report an unknown durable outcome
+  ---
+  duration_ms: 2056.798041
+  type: 'test'
+  ...
+# Subtest: CLI cannot traverse a symlinked ancestor to write outside the signer directory
+ok 6 - CLI cannot traverse a symlinked ancestor to write outside the signer directory
+  ---
+  duration_ms: 27.058917
+  type: 'test'
+  ...
+# (node:52244) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: independent legacy/v0 parser agrees with official deserialization on source SDK fixtures
+ok 7 - independent legacy/v0 parser agrees with official deserialization on source SDK fixtures
+  ---
+  duration_ms: 43.470791
+  type: 'test'
+  ...
+# Subtest: every truncation and every nonempty suffix of a valid message is rejected
+ok 8 - every truncation and every nonempty suffix of a valid message is rejected
+  ---
+  duration_ms: 22.116791
+  type: 'test'
+  ...
+# Subtest: header, packet, version, count, shortvec and account indices fail within bounds
+ok 9 - header, packet, version, count, shortvec and account indices fail within bounds
+  ---
+  duration_ms: 7.576833
+  type: 'test'
+  ...
+# Subtest: v0 resolves all writable loads before readonly loads across tables, rejecting aliases and invalid indices
+ok 10 - v0 resolves all writable loads before readonly loads across tables, rejecting aliases and invalid indices
+  ---
+  duration_ms: 4.260417
+  type: 'test'
+  ...
+# Subtest: bounded UTF8 JSON rejects duplicate keys, unsafe numbers, prototype fields and excessive nesting
+ok 11 - bounded UTF8 JSON rejects duplicate keys, unsafe numbers, prototype fields and excessive nesting
+  ---
+  duration_ms: 0.592208
+  type: 'test'
+  ...
+# Subtest: request transport is exact: canonical base64, lower-case hex, decimal strings, no unknown claims
+ok 12 - request transport is exact: canonical base64, lower-case hex, decimal strings, no unknown claims
+  ---
+  duration_ms: 5.828625
+  type: 'test'
+  ...
+# (node:52245) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: only the publisher journal families are fixture approvable, for both formats and exact fees
+ok 13 - only the publisher journal families are fixture approvable, for both formats and exact fees
+  ---
+  duration_ms: 170.918958
+  type: 'test'
+  ...
+# Subtest: operational mode never accepts synthetic claims or emits signing approval
+ok 14 - operational mode never accepts synthetic claims or emits signing approval
+  ---
+  duration_ms: 4.304292
+  type: 'test'
+  ...
+# Subtest: unexpected programs, instruction families, trailing data and surplus instructions are refused
+ok 15 - unexpected programs, instruction families, trailing data and surplus instructions are refused
+  ---
+  duration_ms: 11.696708
+  type: 'test'
+  ...
+# Subtest: account substitutions, account order, omitted markets, extra signers and writable privileges are refused
+ok 16 - account substitutions, account order, omitted markets, extra signers and writable privileges are refused
+  ---
+  duration_ms: 33.134917
+  type: 'test'
+  ...
+# Subtest: independent origin, sequence/hash, immutable payload, provenance and fencing facts are all checked
+ok 17 - independent origin, sequence/hash, immutable payload, provenance and fencing facts are all checked
+  ---
+  duration_ms: 10.66175
+  type: 'test'
+  ...
+# Subtest: compute and priority fees are exact and bounded; unexplained budgets are refused
+ok 18 - compute and priority fees are exact and bounded; unexplained budgets are refused
+  ---
+  duration_ms: 5.703541
+  type: 'test'
+  ...
+# Subtest: lookup snapshots require matching raw data, owner, provenance, activity and extension evidence
+ok 19 - lookup snapshots require matching raw data, owner, provenance, activity and extension evidence
+  ---
+  duration_ms: 8.414208
+  type: 'test'
+  ...
+# (node:52246) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: durable request identity survives restart; exact retry returns identical decision without audit growth
+ok 20 - durable request identity survives restart; exact retry returns identical decision without audit growth
+  ---
+  duration_ms: 66.88925
+  type: 'test'
+  ...
+# Subtest: different message, request claims or trusted context cannot reuse a prepared identity
+ok 21 - different message, request claims or trusted context cannot reuse a prepared identity
+  ---
+  duration_ms: 109.806459
+  type: 'test'
+  ...
+# Subtest: fixture signatures cover every exact message byte; context changes prevent release
+ok 22 - fixture signatures cover every exact message byte; context changes prevent release
+  ---
+  duration_ms: 89.305833
+  type: 'test'
+  ...
+# Subtest: approval snapshot retries remain historical and cannot release after trusted evidence expires
+ok 23 - approval snapshot retries remain historical and cannot release after trusted evidence expires
+  ---
+  duration_ms: 38.541542
+  type: 'test'
+  ...
+# Subtest: approval holds a local account reservation across replacement attempts and lease expiry
+ok 24 - approval holds a local account reservation across replacement attempts and lease expiry
+  ---
+  duration_ms: 80.152334
+  type: 'test'
+  ...
+# Subtest: abrupt process death at every durable decision/signature boundary has explicit recovery behavior
+ok 25 - abrupt process death at every durable decision/signature boundary has explicit recovery behavior
+  ---
+  duration_ms: 919.968125
+  type: 'test'
+  ...
+# Subtest: signature commit failure leaves an unknown boundary and cannot return an unpersisted signature
+ok 26 - signature commit failure leaves an unknown boundary and cannot return an unpersisted signature
+  ---
+  duration_ms: 59.749375
+  type: 'test'
+  ...
+# Subtest: capacity, disk-full transaction rollback, busy locking and conflict floods are bounded
+ok 27 - capacity, disk-full transaction rollback, busy locking and conflict floods are bounded
+  ---
+  duration_ms: 518.038209
+  type: 'test'
+  ...
+# Subtest: read-only tooling preserves database bytes and forbids writes; mode, permissions and symlinks fail closed
+ok 28 - read-only tooling preserves database bytes and forbids writes; mode, permissions and symlinks fail closed
+  ---
+  duration_ms: 34.477958
+  type: 'test'
+  ...
+# Subtest: durable shutdown fences new decisions and signature release, without implying revocation
+ok 29 - durable shutdown fences new decisions and signature release, without implying revocation
+  ---
+  duration_ms: 88.113583
+  type: 'test'
+  ...
+# Subtest: audit integrity detects edited decisions/signatures/events, missing records, and truncated externally anchored history
+ok 30 - audit integrity detects edited decisions/signatures/events, missing records, and truncated externally anchored history
+  ---
+  duration_ms: 254.597792
+  type: 'test'
+  ...
+# Subtest: operational storage never exposes a signing path and stores explicit missing evidence
+ok 31 - operational storage never exposes a signing path and stores explicit missing evidence
+  ---
+  duration_ms: 29.570458
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3795.013584

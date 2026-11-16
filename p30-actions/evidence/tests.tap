@@ -1,0 +1,48 @@
+TAP version 13
+# (node:97845) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: all four purpose claims remain undecoded and unavailable even when every synthetic structural binding matches
+ok 1 - all four purpose claims remain undecoded and unavailable even when every synthetic structural binding matches
+  ---
+  duration_ms: 7.682
+  type: 'test'
+  ...
+# Subtest: exact genesis, both program images, config, ruleset, evaluator and fresh sequence context are required
+ok 2 - exact genesis, both program images, config, ruleset, evaluator and fresh sequence context are required
+  ---
+  duration_ms: 3.037708
+  type: 'test'
+  ...
+# Subtest: finite ordinal, zero priority/rent and exact proposed per-message/run caps cannot be relaxed
+ok 3 - finite ordinal, zero priority/rent and exact proposed per-message/run caps cannot be relaxed
+  ---
+  duration_ms: 4.560875
+  type: 'test'
+  ...
+# Subtest: full byte consumption, exact instruction/account ordering, privileges and program IDs are checked without an invented action decoder
+ok 4 - full byte consumption, exact instruction/account ordering, privileges and program IDs are checked without an invented action decoder
+  ---
+  duration_ms: 2.760875
+  type: 'test'
+  ...
+# Subtest: completed A1 is excluded; owner-claimed history is neither pending eligibility nor a new funding/settlement grant
+ok 5 - completed A1 is excluded; owner-claimed history is neither pending eligibility nor a new funding/settlement grant
+  ---
+  duration_ms: 0.599917
+  type: 'test'
+  ...
+# Subtest: review decisions reuse durable exact-message/context deduplication without any signature path or service activation
+ok 6 - review decisions reuse durable exact-message/context deduplication without any signature path or service activation
+  ---
+  duration_ms: 85.015875
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 203.854208

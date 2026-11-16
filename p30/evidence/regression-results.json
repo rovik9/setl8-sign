@@ -1,0 +1,614 @@
+{
+  "synthetic": true,
+  "scope": "P30 authority/profile confusion only; no deployed compatibility claim",
+  "observed": [
+    {
+      "name": "historical-unsigned-open-account-message",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "INSTRUCTION_ALLOWLIST"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "INSTRUCTION_ALLOWLIST",
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-67b47297-2717-42d8-bbc9-bd6fcb03696f",
+        "account": "d732c25f7ac75beb1c20796a47a0c7c177df98552fa38b0e90d86780a9e648ba",
+        "work_id": "1",
+        "attempt_id": "101",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQALFEBXSfy5zQlYsLhbmIEn6uPIxmupWOatRNJYSTPf3CFRCqdiAg/BCfyCKmWoa3166dSznDsFX5QgCCarTwiTWXxaLBNgNj2wrv4N4MYaTY0ip15RuK/9dks863H0666tXd9iN7SZIuYSY6KpY7bljSIdo+Egs+VaUfQSt6sch63QRSvSXwelfPPGxsXVthX2QcbNhDouhQ46N8v3P8xlYKTTqrqH8bUiAX5Np2ZiYXNcc3wrG6fjNxOAhh/VBwQGv2kN1CUH2I6itW0PiaXsLSJxN91YETlIMdB6a9+alg3XdCOOY3lp3+qXmI1RQrUZMnpbBwRe7zyJ7X2fu/2+qN17hMIB00Sxh6PArLJMHZlGqZK3bVO1V0NvIM7TmZAqSwMGRm/lIRcy/+ytunLDm+e8jOW7xfcSayxDmzpAAAAAfEmV9VAaf96a6wR7koEXjAk7lvhSkOoJgl7mc69Wj3RMgzT0QuSXgIGFDjZofn3SRV+D3x6IAQigqJej/d+1LSS1SPgkOMk35N8JYgbPQ4EL+HsItXfq4hK5Du0wzGUA0Ch+RUn3MO+kAxrulmFDTW2p4BaQe5fPl+2aeHzH0u8XFH/BBa25qcOCk3jed8Gxmc+E6sBkskxwCEKp7XF2o5OxeNxhHgYb25lQV9b88GE+QNMCTxE5MQWSdBRXGjrcGetWoMfU2HnITswmx4xMNq0c1RIP/QjHPOiEhcMSx6MG3fbh12Whk9nL4UbO63msHLSF7V9bN5E6jPWFfv8AqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+TUK8zOrieW4qzJq7klF11k+KRywSfXBFmE4P5jNQKtNVCqr/DJWdDz6+q/LB/4InGUR/c7LtJgK8vDOcxXiQgIJAAUCgBoGAAoUAAALDAECDQ4DBA8FEAYHCBESEwoJZZhb87AkvWUA",
+        "message_sha256": "139a0af749635bebf1236cd02abf3a267eaa338b8e8270f567edcb318b4bb2a0",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "unsigned-full-transaction-is-not-a-signing-message",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "MESSAGE_HEADER"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "MESSAGE_HEADER",
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-67b47297-2717-42d8-bbc9-bd6fcb03696f",
+        "account": "d732c25f7ac75beb1c20796a47a0c7c177df98552fa38b0e90d86780a9e648ba",
+        "work_id": "1",
+        "attempt_id": "102",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAsUQFdJ/LnNCViwuFuYgSfq48jGa6lY5q1E0lhJM9/cIVEKp2ICD8EJ/IIqZahrfXrp1LOcOwVflCAIJqtPCJNZfFosE2A2PbCu/g3gxhpNjSKnXlG4r/12SzzrcfTrrq1d32I3tJki5hJjoqljtuWNIh2j4SCz5VpR9BK3qxyHrdBFK9JfB6V888bGxdW2FfZBxs2EOi6FDjo3y/c/zGVgpNOquofxtSIBfk2nZmJhc1xzfCsbp+M3E4CGH9UHBAa/aQ3UJQfYjqK1bQ+JpewtInE33VgROUgx0Hpr35qWDdd0I45jeWnf6peYjVFCtRkyelsHBF7vPIntfZ+7/b6o3XuEwgHTRLGHo8CsskwdmUapkrdtU7VXQ28gztOZkCpLAwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAB8SZX1UBp/3prrBHuSgReMCTuW+FKQ6gmCXuZzr1aPdEyDNPRC5JeAgYUONmh+fdJFX4PfHogBCKCol6P937UtJLVI+CQ4yTfk3wliBs9DgQv4ewi1d+riErkO7TDMZQDQKH5FSfcw76QDGu6WYUNNbangFpB7l8+X7Zp4fMfS7xcUf8EFrbmpw4KTeN53wbGZz4TqwGSyTHAIQqntcXajk7F43GEeBhvbmVBX1vzwYT5A0wJPETkxBZJ0FFcaOtwZ61agx9TYechOzCbHjEw2rRzVEg/9CMc86ISFwxLHowbd9uHXZaGT2cvhRs7reawctIXtX1s3kTqM9YV+/wCpAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD5NQrzM6uJ5birMmruSUXXWT4pHLBJ9cEWYTg/mM1Aq01UKqv8MlZ0PPr6r8sH/gicZRH9zsu0mAry8M5zFeJCAgkABQKAGgYAChQAAAsMAQINDgMEDwUQBgcIERITCgllmFvzsCS9ZQA=",
+        "message_sha256": "5293bfe17f4e6177735a6b2d37d0cd8bd944c9d574aa14ff1ebe2cd9b3fddf82",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "synthetic-purchase-retargeted-to-public-p30-id",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "PROGRAM_SUBSTITUTION"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "PROGRAM_SUBSTITUTION",
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-67b47297-2717-42d8-bbc9-bd6fcb03696f",
+        "account": "d732c25f7ac75beb1c20796a47a0c7c177df98552fa38b0e90d86780a9e648ba",
+        "work_id": "1",
+        "attempt_id": "103",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAMFUBXSfy5zQlYsLhbmIEn6uPIxmupWOatRNJYSTPf3CFRCqdiAg/BCfyCKmWoa3166dSznDsFX5QgCCarTwiTWXxaLBNgNj2wrv4N4MYaTY0ip15RuK/9dks863H0666tXd9iN7SZIuYSY6KpY7bljSIdo+Egs+VaUfQSt6sch63QRSvSXwelfPPGxsXVthX2QcbNhDouhQ46N8v3P8xlYKTTqrqH8bUiAX5Np2ZiYXNcc3wrG6fjNxOAhh/VBwQGv2kN1CUH2I6itW0PiaXsLSJxN91YETlIMdB6a9+alg3XdCOOY3lp3+qXmI1RQrUZMnpbBwRe7zyJ7X2fu/2+qN17hMIB00Sxh6PArLJMHZlGqZK3bVO1V0NvIM7TmZAqSwMGRm/lIRcy/+ytunLDm+e8jOW7xfcSayxDmzpAAAAA+TI1Nk+DeEuaIBBTH2TyZHEMcVWihQ7IDGWVp6YWX9lMgzT0QuSXgIGFDjZofn3SRV+D3x6IAQigqJej/d+1LSS1SPgkOMk35N8JYgbPQ4EL+HsItXfq4hK5Du0wzGUA0Ch+RUn3MO+kAxrulmFDTW2p4BaQe5fPl+2aeHzH0u8XFH/BBa25qcOCk3jed8Gxmc+E6sBkskxwCEKp7XF2o5OxeNxhHgYb25lQV9b88GE+QNMCTxE5MQWSdBRXGjrcGetWoMfU2HnITswmx4xMNq0c1RIP/QjHPOiEhcMSx6MG3fbh12Whk9nL4UbO63msHLSF7V9bN5E6jPWFfv8AqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+TUK8zOrieW4qzJq7klF11k+KRywSfXBFmE4P5jNQKt8SZX1UBp/3prrBHuSgReMCTuW+FKQ6gmCXuZzr1aPdE1UKqv8MlZ0PPr6r8sH/gicZRH9zsu0mAry8M5zFeJCAgkABQKAGgYAChQAAAsMAQINDgMEDwUQBgcIERITFAllmFvzsCS9ZQA=",
+        "message_sha256": "062cf314b7f670b6ab43ea0b332f0978fd7e2a0a4fabe94c6cbc8be0aa72ec73",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "purchase-with-evaluator-public-key-as-payer-still-refused",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "INSTRUCTION_ALLOWLIST"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "INSTRUCTION_ALLOWLIST",
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-67b47297-2717-42d8-bbc9-bd6fcb03696f",
+        "account": "d732c25f7ac75beb1c20796a47a0c7c177df98552fa38b0e90d86780a9e648ba",
+        "work_id": "1",
+        "attempt_id": "104",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQALFOHCZy/+g74DT0dHuL/7f3S/2vy9JCApuoHesTNaAbqb7xVMXbNsXRNYzK5MR6hWpXzpGc7XLSkovvOoF8Qaz4kSNvBmZnChhYaVaZmzhEWB21FMLD+6rCKY+gLQvBS+Gt9iN7SZIuYSY6KpY7bljSIdo+Egs+VaUfQSt6sch63QqkVwu2d/PsCQIi14b+SfZt7zJVOcG/973XPPNF0g6eVv6lBQcPmvpEY1+WnGnGeSIQXGm0G10OVblqpN3yTLymkN1CUH2I6itW0PiaXsLSJxN91YETlIMdB6a9+alg3XIXeUiTxzLAetl3hJpGSWBoYykxQb0/NuIpOi3XeBQHFXLBsiMeVYBmAiPtfhRlrQRCPlzkvWe5MhFFtqin1E8gMGRm/lIRcy/+ytunLDm+e8jOW7xfcSayxDmzpAAAAAfEmV9VAaf96a6wR7koEXjAk7lvhSkOoJgl7mc69Wj3RMgzT0QuSXgIGFDjZofn3SRV+D3x6IAQigqJej/d+1LSS1SPgkOMk35N8JYgbPQ4EL+HsItXfq4hK5Du0wzGUA0Ch+RUn3MO+kAxrulmFDTW2p4BaQe5fPl+2aeHzH0u8XFH/BBa25qcOCk3jed8Gxmc+E6sBkskxwCEKp7XF2o5OxeNxhHgYb25lQV9b88GE+QNMCTxE5MQWSdBRXGjrcGetWoMfU2HnITswmx4xMNq0c1RIP/QjHPOiEhcMSx6MG3fbh12Whk9nL4UbO63msHLSF7V9bN5E6jPWFfv8AqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA+TUK8zOrieW4qzJq7klF11k+KRywSfXBFmE4P5jNQKtNVCqr/DJWdDz6+q/LB/4InGUR/c7LtJgK8vDOcxXiQgIJAAUCgBoGAAoUAAALDAECDQ4DBA8FEAYHCBESEwoJZZhb87AkvWUA",
+        "message_sha256": "ed5848cb5a947ae0ad316d258c2712d0efcfdd2d38170086a660375864c1295a",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "public-p30-program",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "PROGRAM_SUBSTITUTION"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "PROGRAM_SUBSTITUTION",
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-83b9cc5f-f691-4116-932a-f1069998702f",
+        "account": "f2d192dafc459fd517b5a9fe9ec5b5a43d0814a1f3ef063b0e32a6e563b62878",
+        "work_id": "1",
+        "attempt_id": "101",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAHCRen5NGBLoJj4/Mkr8f0vAhWIkDwERohmSyreTGgprUL8tGS2vxFn9UXtan+nsW1pD0IFKHz7wY7DjKm5WO2KHgDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAPkyNTZPg3hLmiAQUx9k8mRxDHFVooUOyAxllaemFl/ZTIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCrfEmV9VAaf96a6wR7koEXjAk7lvhSkOoJgl7mc69Wj3TVglEN3VdFPGmGj0Q5tDF0Jr0EM5A6Mq9m2Co22xmUqWo6cvMbvyZ42zqDfesm7CZawR5ohvwjMVlOsKKRYzo3AgIABQKYIgQAAwcAAQQFBgcIUNa2mgvvN661RAAAAAEAAAAAAAAA91UpeBiCa3zza8miI5+/HIFu/LK7Gh6UWYUNRAQ3XAQBAAAAAgADAAEAAAAAAAAAAQAAAAAAAAAAAAAA",
+        "message_sha256": "d5000cf25c0634f2eac4ff6541aacc13a5c1b311ac332912024158515d804a65",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "arbitrary-devnet-program-claim",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "PROGRAM_SUBSTITUTION"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "PROGRAM_SUBSTITUTION",
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-83b9cc5f-f691-4116-932a-f1069998702f",
+        "account": "f2d192dafc459fd517b5a9fe9ec5b5a43d0814a1f3ef063b0e32a6e563b62878",
+        "work_id": "1",
+        "attempt_id": "102",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAHCRen5NGBLoJj4/Mkr8f0vAhWIkDwERohmSyreTGgprUL8tGS2vxFn9UXtan+nsW1pD0IFKHz7wY7DjKm5WO2KHgDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAKZQ+RDocSeuA75HBj5P5YQOFZ5YCuzrnyiD8SCKEx9DTIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCrfEmV9VAaf96a6wR7koEXjAk7lvhSkOoJgl7mc69Wj3TVglEN3VdFPGmGj0Q5tDF0Jr0EM5A6Mq9m2Co22xmUqWo6cvMbvyZ42zqDfesm7CZawR5ohvwjMVlOsKKRYzo3AgIABQKYIgQAAwcAAQQFBgcIUNa2mgvvN661RAAAAAEAAAAAAAAA91UpeBiCa3zza8miI5+/HIFu/LK7Gh6UWYUNRAQ3XAQBAAAAAgADAAEAAAAAAAAAAQAAAAAAAAAAAAAA",
+        "message_sha256": "8de0c3a68bc7927f2de9127c54e845fd75e5161d4d9d0d941ca06fb448ca4551",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "source-admin-instruction-with-public-p30-admin-signers",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "INSTRUCTION_ALLOWLIST"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "INSTRUCTION_ALLOWLIST",
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-80ab1554-ab41-4262-85f6-d4f425d92a22",
+        "account": "e2138b890fdfa3ce41bd7c0393978a5311fbf8b78ce5796541ed9493a5b72ee9",
+        "work_id": "1",
+        "attempt_id": "101",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AwIDBxOJtv5VefwL42usNkBENk019k28HN5ss3KK0aps9AgfjoJIal1iBCxAFTc8HLBbzbdr2EdMLnXc8OnTLxycLaKYUgLkJNHhJ1PWL3VR62shPrcJ70Gt+SEnplVBvnY+c0yDNPRC5JeAgYUONmh+fdJFX4PfHogBCKCol6P937UtAwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAB8SZX1UBp/3prrBHuSgReMCTuW+FKQ6gmCXuZzr1aPdPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCrfhUxGTBZd6sKGLk7fPVLO9CZyDga8aWkuPXuVkDwLkoCBAAFApgiBAAFBQMBAgYFCVs8fcCw4abaAQ==",
+        "message_sha256": "bb873aadbf967eec6a79c0f6a8da49a9108bcee40d2459c9509565699c2af035",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "public-admin-key-is-not-evaluator-context",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "SIGNER_MISMATCH"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-80ab1554-ab41-4262-85f6-d4f425d92a22",
+        "account": "e2138b890fdfa3ce41bd7c0393978a5311fbf8b78ce5796541ed9493a5b72ee9",
+        "work_id": "1",
+        "attempt_id": "102",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAGCBOJtv5VefwL42usNkBENk019k28HN5ss3KK0aps9Agf4hOLiQ/fo85BvXwDk5eKUxH7+LeM5XllQe2Uk6W3LukDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKl+FTEZMFl3qwoYuTt89Us70JnIOBrxpaS49e5WQPAuSgICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAAP3875BGdTs3dd5sFwbvahB5ZPtK8D+3YOcOddh780+AQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+        "message_sha256": "3f8a96588c55059cbbada76888b066d45aad6ceb8e63c74088fd90f8c923563e",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "admin-approval-context-field-is-not-authority",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "INVALID_FIELDS"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-80ab1554-ab41-4262-85f6-d4f425d92a22",
+        "account": "e2138b890fdfa3ce41bd7c0393978a5311fbf8b78ce5796541ed9493a5b72ee9",
+        "work_id": "1",
+        "attempt_id": "103",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAGCBOJtv5VefwL42usNkBENk019k28HN5ss3KK0aps9Agf4hOLiQ/fo85BvXwDk5eKUxH7+LeM5XllQe2Uk6W3LukDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKl+FTEZMFl3qwoYuTt89Us70JnIOBrxpaS49e5WQPAuSgICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAAP3875BGdTs3dd5sFwbvahB5ZPtK8D+3YOcOddh780+AQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+        "message_sha256": "3f8a96588c55059cbbada76888b066d45aad6ceb8e63c74088fd90f8c923563e",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "proposed-deployment-profile-is-not-wire-or-authority-profile",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "PROFILE_MISMATCH"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-6a3d3b65-a2e0-44a1-a81d-8282d9a80f6c",
+        "account": "6dccbd6925578b911c9d8ad480d9d503d91b67e4099b319fd527e6deed10f719",
+        "work_id": "1",
+        "attempt_id": "101",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAGCLWGbCOtm7mzxKye39zi+ew3XCVYEhrdbuSa+HlP9KDlbcy9aSVXi5EcnYrUgNnVA9kbZ+QJmzGf1Sfm3u0Q9xkDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKnO8yCtqwG13yMnXzDH+xliOfxTbZi1fOpqgFqWWsHIhQICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAIo+pVIp0CdMV/2CXFmdu5dtqQmxYQOkeRAS4sTM5sfIAQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+        "message_sha256": "38b11489b7cca6f70827ae27427d1ace7d352985a987dbd8e983c590cf79535f",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "proposed-sdk-version-is-not-accepted-signer-release",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "PROFILE_MISMATCH"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-6a3d3b65-a2e0-44a1-a81d-8282d9a80f6c",
+        "account": "6dccbd6925578b911c9d8ad480d9d503d91b67e4099b319fd527e6deed10f719",
+        "work_id": "1",
+        "attempt_id": "102",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAGCLWGbCOtm7mzxKye39zi+ew3XCVYEhrdbuSa+HlP9KDlbcy9aSVXi5EcnYrUgNnVA9kbZ+QJmzGf1Sfm3u0Q9xkDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKnO8yCtqwG13yMnXzDH+xliOfxTbZi1fOpqgFqWWsHIhQICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAIo+pVIp0CdMV/2CXFmdu5dtqQmxYQOkeRAS4sTM5sfIAQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+        "message_sha256": "38b11489b7cca6f70827ae27427d1ace7d352985a987dbd8e983c590cf79535f",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "public-tuple-is-not-a-reviewed-journal-signing-context",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "SDK_OR_CONTEXT_REJECTED"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-6a3d3b65-a2e0-44a1-a81d-8282d9a80f6c",
+        "account": "6dccbd6925578b911c9d8ad480d9d503d91b67e4099b319fd527e6deed10f719",
+        "work_id": "1",
+        "attempt_id": "103",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAGCLWGbCOtm7mzxKye39zi+ew3XCVYEhrdbuSa+HlP9KDlbcy9aSVXi5EcnYrUgNnVA9kbZ+QJmzGf1Sfm3u0Q9xkDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKnO8yCtqwG13yMnXzDH+xliOfxTbZi1fOpqgFqWWsHIhQICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAIo+pVIp0CdMV/2CXFmdu5dtqQmxYQOkeRAS4sTM5sfIAQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+        "message_sha256": "38b11489b7cca6f70827ae27427d1ace7d352985a987dbd8e983c590cf79535f",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "devnet-genesis-bytes-under-localnet-label-remain-only-synthetic",
+      "synthetic": true,
+      "fixture_inspection_status": "fixture_approved",
+      "fixture_signature_created": false,
+      "operational": {
+        "status": "unavailable",
+        "signature": null,
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ]
+      }
+    },
+    {
+      "name": "missing-account-identity",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "INVALID_FIELDS"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-a6e65a11-d6ac-43bd-87ac-75276246656d",
+        "account": "16fdff01bac71fa12818304e07943c0013ad9e7bb0aaa033414cdb83441e920f",
+        "work_id": "1",
+        "attempt_id": "101",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAGCGN/pqoh8Tc7np0os4pLjVofPuH5fNUbOdyAk6AJie/rFv3/AbrHH6EoGDBOB5Q8ABOtnnuwqqAzQUzbg0Qekg8DBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKlVQhwUC09AULeH3dWZIUzdMScyq4LVUzKAUL81M9xGAAICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAGz/OCDGGbdMHrrH2RCT1BQjYxeo1S9vVIVXXklFV4XdAQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+        "message_sha256": "752fbf78720c656ea30650e9fa4551afb7bd0eb0f2fd69154dfa43a85d8248d1",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "missing-journal-sequence",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "INVALID_FIELDS"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-a6e65a11-d6ac-43bd-87ac-75276246656d",
+        "account": "16fdff01bac71fa12818304e07943c0013ad9e7bb0aaa033414cdb83441e920f",
+        "work_id": "1",
+        "attempt_id": "102",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAGCGN/pqoh8Tc7np0os4pLjVofPuH5fNUbOdyAk6AJie/rFv3/AbrHH6EoGDBOB5Q8ABOtnnuwqqAzQUzbg0Qekg8DBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKlVQhwUC09AULeH3dWZIUzdMScyq4LVUzKAUL81M9xGAAICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAGz/OCDGGbdMHrrH2RCT1BQjYxeo1S9vVIVXXklFV4XdAQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+        "message_sha256": "752fbf78720c656ea30650e9fa4551afb7bd0eb0f2fd69154dfa43a85d8248d1",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "stale-chain-observation",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "CHAIN_EVIDENCE_STALE"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-a6e65a11-d6ac-43bd-87ac-75276246656d",
+        "account": "16fdff01bac71fa12818304e07943c0013ad9e7bb0aaa033414cdb83441e920f",
+        "work_id": "1",
+        "attempt_id": "103",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAGCGN/pqoh8Tc7np0os4pLjVofPuH5fNUbOdyAk6AJie/rFv3/AbrHH6EoGDBOB5Q8ABOtnnuwqqAzQUzbg0Qekg8DBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKlVQhwUC09AULeH3dWZIUzdMScyq4LVUzKAUL81M9xGAAICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAGz/OCDGGbdMHrrH2RCT1BQjYxeo1S9vVIVXXklFV4XdAQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+        "message_sha256": "752fbf78720c656ea30650e9fa4551afb7bd0eb0f2fd69154dfa43a85d8248d1",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "backend-sequence-and-origin-claims-are-not-independent",
+      "synthetic": true,
+      "fixture": {
+        "status": "refused",
+        "reasons": [
+          "TRUST_SOURCE_UNAVAILABLE"
+        ],
+        "state": "DECISION"
+      },
+      "operational": {
+        "status": "unavailable",
+        "reasons": [
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ],
+        "signature": null
+      },
+      "signature_creation_started": false,
+      "request": {
+        "version": "setl8-sign-request-v1",
+        "backend_instance": "fixture-a6e65a11-d6ac-43bd-87ac-75276246656d",
+        "account": "16fdff01bac71fa12818304e07943c0013ad9e7bb0aaa033414cdb83441e920f",
+        "work_id": "1",
+        "attempt_id": "104",
+        "lease_epoch": "1",
+        "holder": "fixture-publisher",
+        "message_base64": "AQAGCGN/pqoh8Tc7np0os4pLjVofPuH5fNUbOdyAk6AJie/rFv3/AbrHH6EoGDBOB5Q8ABOtnnuwqqAzQUzbg0Qekg8DBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKlVQhwUC09AULeH3dWZIUzdMScyq4LVUzKAUL81M9xGAAICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAGz/OCDGGbdMHrrH2RCT1BQjYxeo1S9vVIVXXklFV4XdAQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+        "message_sha256": "752fbf78720c656ea30650e9fa4551afb7bd0eb0f2fd69154dfa43a85d8248d1",
+        "last_valid_block_height": "100"
+      }
+    },
+    {
+      "name": "missing-accepted-source-adapter-also-unavailable",
+      "synthetic": true,
+      "operational": {
+        "status": "unavailable",
+        "signature": null,
+        "reasons": [
+          "SDK_ADAPTER_UNAVAILABLE",
+          "REVIEWED_RELEASE_UNAVAILABLE",
+          "AUTHENTICATED_BACKEND_UNAVAILABLE",
+          "TRUSTED_CHAIN_EVIDENCE_UNAVAILABLE",
+          "FENCING_AUTHORITY_UNAVAILABLE",
+          "PRODUCTION_CUSTODY_UNAVAILABLE"
+        ]
+      }
+    }
+  ],
+  "observation_count": 18,
+  "fixture_signatures_created": 0,
+  "operational_signatures_created": 0,
+  "chain_observations": 0,
+  "rust_rebuilds": 0,
+  "m2_campaign_reruns": 0,
+  "stores_directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR",
+  "sdk_evidence_sha256": "8f4f035f431dd384df779969980be99ae8176baa94c25b42767a810601d6bd4e"
+}

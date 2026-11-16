@@ -1,0 +1,53 @@
+node --check p30/authority-boundary.test.mjs
+
+node --check p30/check.mjs
+
+node --test p30/authority-boundary.test.mjs
+TAP version 13
+# (node:74468) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: historical source fixture inspection remains usable; the public P30 tuple is not an accepted signer profile
+ok 1 - historical source fixture inspection remains usable; the public P30 tuple is not an accepted signer profile
+  ---
+  duration_ms: 56.097416
+  type: 'test'
+  ...
+# Subtest: unsigned purchase message and transaction packet stay trader responsibilities and cannot enter evaluator signing
+ok 2 - unsigned purchase message and transaction packet stay trader responsibilities and cannot enter evaluator signing
+  ---
+  duration_ms: 140.055708
+  type: 'test'
+  ...
+# Subtest: journal bytes using the P30 program or an arbitrary program cannot inherit historical evaluator authority
+ok 3 - journal bytes using the P30 program or an arbitrary program cannot inherit historical evaluator authority
+  ---
+  duration_ms: 83.968959
+  type: 'test'
+  ...
+# Subtest: public admin identities, admin instructions and backend approval claims do not grant evaluator signing
+ok 4 - public admin identities, admin instructions and backend approval claims do not grant evaluator signing
+  ---
+  duration_ms: 101.58025
+  type: 'test'
+  ...
+# Subtest: P30 profile names, candidate versions and cluster labels cannot relax the existing source-only policy
+ok 5 - P30 profile names, candidate versions and cluster labels cannot relax the existing source-only policy
+  ---
+  duration_ms: 108.665375
+  type: 'test'
+  ...
+# Subtest: missing or stale independent identity and journal sequence evidence remains unavailable even with parseable exact bytes
+ok 6 - missing or stale independent identity and journal sequence evidence remains unavailable even with parseable exact bytes
+  ---
+  duration_ms: 132.163584
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 715.653708

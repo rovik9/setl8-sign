@@ -1,0 +1,11 @@
+{
+  "groups": 6,
+  "actual_backend_commands": 0,
+  "actual_provider_calls": 0,
+  "operational_key_reads": 0,
+  "configured_evaluator_signatures": 0,
+  "disposable_memory_signature_primitive": true,
+  "positive_cli_packet": "explicit mock DTO; not configured signature",
+  "real_store_checks": "read-only UNKNOWN and wrong identity",
+  "chain_submission": 0
+}

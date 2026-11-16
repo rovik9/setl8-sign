@@ -1,0 +1,13 @@
+{
+  "name": "setl8-sign",
+  "version": "0.1.0-dev.1",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.23.2", "npm": "10.9.8" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node tools/check.mjs && npm test",
+    "signer": "node src/cli.mjs",
+    "fixture": "node src/cli.mjs fixture-demo"
+  }
+}

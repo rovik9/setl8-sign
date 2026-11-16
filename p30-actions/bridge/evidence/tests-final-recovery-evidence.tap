@@ -1,0 +1,48 @@
+TAP version 13
+# (node:26991) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: DB evidence validates verbatim original bytes, strict refs, hash, kind bounds and UTF8
+ok 1 - DB evidence validates verbatim original bytes, strict refs, hash, kind bounds and UTF8
+  ---
+  duration_ms: 0.887334
+  type: 'test'
+  ...
+# Subtest: original origin authentication awaits both DB-owned genesis responses and rejects substituted asynchronous bytes
+ok 2 - original origin authentication awaits both DB-owned genesis responses and rejects substituted asynchronous bytes
+  ---
+  duration_ms: 0.49925
+  type: 'test'
+  ...
+# Subtest: archived DB response over 3MiB remains verbatim within 6MiB; live parser retains 3MiB cap
+ok 3 - archived DB response over 3MiB remains verbatim within 6MiB; live parser retains 3MiB cap
+  ---
+  duration_ms: 19.368584
+  type: 'test'
+  ...
+# Subtest: verification-only reconstruction preserves exact packet with disposable memory key and rejects configured/wrong message identity
+ok 4 - verification-only reconstruction preserves exact packet with disposable memory key and rejects configured/wrong message identity
+  ---
+  duration_ms: 1.3845
+  type: 'test'
+  ...
+# Subtest: real read-only store recovery after restart returns UNKNOWN without mutating reservations, fences or audit
+ok 5 - real read-only store recovery after restart returns UNKNOWN without mutating reservations, fences or audit
+  ---
+  duration_ms: 49.155083
+  type: 'test'
+  ...
+# Subtest: lost recovery stdout and fresh recovery service preserve original identity and fixture packet without entering release or providers
+ok 6 - lost recovery stdout and fresh recovery service preserve original identity and fixture packet without entering release or providers
+  ---
+  duration_ms: 0.529542
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 166.707

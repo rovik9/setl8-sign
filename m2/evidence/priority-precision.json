@@ -1,0 +1,138 @@
+{
+  "synthetic": true,
+  "signed": false,
+  "produced": {
+    "case_id": 31,
+    "facts": {
+      "blockhash": "8383838383838383838383838383838383838383838383838383838383838383",
+      "challenge_id": "31",
+      "cu_limit": "271000",
+      "ending_hash": "fc6684b86cfedb41f0438f0c309e2237556a680b70e6832593a875ecc6d40a06",
+      "ending_sequence": "1",
+      "format": "v0",
+      "genesis_hash": "0707070707070707070707070707070707070707070707070707070707070707",
+      "kind": "PostJournal",
+      "lookups": [
+        {
+          "address": "b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5",
+          "data_hex": "01000000ffffffffffffffff32000000000000000000000000000000000000000000000000000000000000000000000000000000000000008848e6c54fc6fb269f138aecef37c5ed38a7a4fc58a752f6c9081241819d1f674c8334f442e4978081850e36687e7dd2455f83df1e880108a0a897a3fddfb52d24b548f82438c937e4df096206cf43810bf87b08b577eae212b90eed30cc6500f9350af333ab89e5b8ab326aee4945d7593e291cb049f5c11661383f98cd40abd582510ddd57453c69868f4439b4317426bd0433903a32af66d82a36db1994a9",
+          "observed_slot": 51,
+          "owner": "0277a6af97339b7ac88d1892c90446f50002309266f62e53c118244982000000"
+        }
+      ],
+      "markets": [
+        3
+      ],
+      "payload_hex": "01000000000000007e690db4a8cfc71b35ec62186d79ee092492208f1a0537fd24248175a5b1f26f01000000020003000100000000000000010000000000000000000000",
+      "previous_hash": "7e690db4a8cfc71b35ec62186d79ee092492208f1a0537fd24248175a5b1f26f",
+      "priority_micro_lamports": "9007199254740993",
+      "reason": null,
+      "ruleset_version": 1,
+      "trader": "5151515151515151515151515151515151515151515151515151515151515151",
+      "transaction_size": 349
+    },
+    "producer": "setl8_publisher::compile",
+    "publisher_request": {
+      "account": "8848e6c54fc6fb269f138aecef37c5ed38a7a4fc58a752f6c9081241819d1f67",
+      "attempt_id": "31",
+      "holder": "synthetic-rust-publisher",
+      "last_valid_block_height": "100",
+      "lease_epoch": "1",
+      "message_base64": "gAEAAgOBuLXGrvKm5zwkn9tk10RYSPKKLlpPmuytETrUQBSi6wMGRm/lIRcy/+ytunLDm+e8jOW7xfcSayxDmzpAAAAAfEmV9VAaf96a6wR7koEXjAk7lvhSkOoJgl7mc69Wj3SDg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODgwMBAAUCmCIEAAEACQMBAAAAAAAgAAIHAAMFBAcCBlDWtpoL7zeutUQAAAABAAAAAAAAAH5pDbSoz8cbNexiGG157gkkkiCPGgU3/SQkgXWlsfJvAQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAAG1tbW1tbW1tbW1tbW1tbW1tbW1tbW1tbW1tbW1tbW1tQEABAIBBAM=",
+      "message_sha256": "8a93a2c29a461b36c3d52449f0271fa6fd9b640b8a0be0cb5b7cfe04d1306042",
+      "work_id": "31"
+    },
+    "synthetic": true,
+    "version": "setl8-sign-rust-produced-v1"
+  },
+  "decision": {
+    "authority": "disposable-synthetic-fixture-only",
+    "context_sha256": "94d538e14054eb5cdeb2c081a99c8b6a9d938188c724ae83939b5f6fcf4e291a",
+    "inspection": {
+      "accounts": [
+        {
+          "address": "81b8b5c6aef2a6e73c249fdb64d7445848f28a2e5a4f9aecad113ad44014a2eb",
+          "signer": true,
+          "source": "static",
+          "writable": true
+        },
+        {
+          "address": "0306466fe5211732ffecadba72c39be7bc8ce5bbc5f7126b2c439b3a40000000",
+          "signer": false,
+          "source": "static",
+          "writable": false
+        },
+        {
+          "address": "7c4995f5501a7fde9aeb047b9281178c093b96f85290ea09825ee673af568f74",
+          "signer": false,
+          "source": "static",
+          "writable": false
+        }
+      ],
+      "blockhash": "8383838383838383838383838383838383838383838383838383838383838383",
+      "complete": false,
+      "format": "v0",
+      "instructions": [
+        {
+          "data": "0298220400",
+          "indices": [],
+          "programIndex": 1
+        },
+        {
+          "data": "030100000000002000",
+          "indices": [],
+          "programIndex": 1
+        },
+        {
+          "data": "d6b69a0bef37aeb54400000001000000000000007e690db4a8cfc71b35ec62186d79ee092492208f1a0537fd24248175a5b1f26f01000000020003000100000000000000010000000000000000000000",
+          "indices": [
+            0,
+            3,
+            5,
+            4,
+            7,
+            2,
+            6
+          ],
+          "programIndex": 2
+        }
+      ],
+      "loadedCount": 5,
+      "lookups": [
+        {
+          "address": "b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5b5",
+          "readonly": [
+            2,
+            1,
+            4,
+            3
+          ],
+          "writable": [
+            0
+          ]
+        }
+      ],
+      "requiredSignatures": 1,
+      "source_surface": {
+        "account_relationships": "requires-independent-trusted-context",
+        "application": "post_journal",
+        "compute_units": 271000,
+        "event_count": 1,
+        "first_sequence": "1",
+        "payload_sha256": "ef38dc435ee1af6bab1db10f9d40809ab62c9c0ee27a945b2d7628274106ab78",
+        "previous_hash": "7e690db4a8cfc71b35ec62186d79ee092492208f1a0537fd24248175a5b1f26f",
+        "priority_micro_lamports": "9007199254740993",
+        "proof_count": 0
+      }
+    },
+    "message_sha256": "8a93a2c29a461b36c3d52449f0271fa6fd9b640b8a0be0cb5b7cfe04d1306042",
+    "policy_sha256": "88bb00d9b4929e3c00d17bdc84408a7078db7fd38a0ad8d07ff87fafb8e2f2a3",
+    "policy_version": "setl8-sign-m1-v1",
+    "reasons": [
+      "FEE_BUDGET"
+    ],
+    "signing_enabled": false,
+    "status": "refused",
+    "version": "setl8-sign-decision-v1"
+  }
+}

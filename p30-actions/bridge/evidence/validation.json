@@ -1,0 +1,729 @@
+{
+  "scope": "BTC-only two-journal implementation ready for Origin source review; acquisition and authority OFF",
+  "checked_at_utc": "2026-11-04T06:35:37.385Z",
+  "node": "v22.23.2",
+  "consolidated_checks": {
+    "groups": 27,
+    "passed": 27,
+    "failed": 0,
+    "raw_tap": "tests-consolidated.tap",
+    "note": "Existing scoped suite reused; no accepted M1/M2/P30 or SDK campaign rerun."
+  },
+  "final_contract_alignment": {
+    "groups": 5,
+    "passed": 5,
+    "failed": 0,
+    "raw_tap": "tests-final-alignment.tap",
+    "reason": "Latest concrete aa55 chain wire added distinct source/npm identities and first-run quantity/nonce fields; relevant existing subset rechecked."
+  },
+  "syntax_checks": {
+    "node": "v22.23.2",
+    "syntax_files_checked": 28,
+    "passed": true
+  },
+  "profile": {
+    "version": "p30-devnet-two-journal-semantic-v1",
+    "scope": "devnet-rehearsal",
+    "actions": [
+      "post_journal"
+    ],
+    "stages": [
+      "Market",
+      "Close"
+    ],
+    "max_transactions": 2,
+    "max_unsigned_revisions_per_job": 4,
+    "first_run_policy_sha256": "1a1ccdb0e7917c1299bccf0965a45c0809c0ea2c56076ac8eb5938f535fb0e78",
+    "fee_cap_lamports": "10000",
+    "run_fee_cap_lamports": "20000",
+    "rent_cap_lamports": "0",
+    "priority_micro_lamports": "0",
+    "max_context_age_ms": 15000,
+    "max_run_ms": 3600000,
+    "max_compute_units": 1400000,
+    "runtime_fingerprint": "27bfe9011f375831c59a45b8205b4e278c8c13fdde93155a5ba797dab292dd59",
+    "reference_sha256": "0de33de496d83196626c0710215d96dfac15ab0f660a624957667388996610cf"
+  },
+  "policy_sha256": "bc15ee26b9ff8ac83b96aaf5f8e38d2c0a64daf16ba56f0dc88956753d653c01",
+  "source_digest": "cd23c9448aea3bf15c9b278716d257d8d991f0bdcaa1c55d5a48cb833804ef51",
+  "contracts": {
+    "signing_work": "48b64b3918b008475cf30fdd26c422bfb555ac0b204d8e2465203535e6d09304",
+    "chain_evidence": "aa55f119d449306a33c45ef0afc90d0ff99afd1f2973b8c0d732935f038bee6e",
+    "runtime_pin": "27bfe9011f375831c59a45b8205b4e278c8c13fdde93155a5ba797dab292dd59",
+    "sdk_review": "2a505c8c54ff93ffb2710804b0a7c1a770c186de2a7238906804c45a98827ad0",
+    "evidence_ref": "db18daaa81b64412d9fd05200184db107f455e93c023210793dc0bb05fc38dfc"
+  },
+  "contracts_match": true,
+  "protected_files": {
+    "count": 142,
+    "changed": [],
+    "missing": [],
+    "details": "preservation-after.json"
+  },
+  "approved_vendor": {
+    "file_count": 85,
+    "changed": [],
+    "manifest": "../dev6-manifest.json"
+  },
+  "store_audits": [
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-JlXm6H/positive/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "slots": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "RESERVED"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-JlXm6H/pair/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 2,
+      "slots": 2,
+      "unsigned_revisions": 2,
+      "fee_reserved_lamports": "20000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "6d585656b1dc0a21114ddd771fd1231976c7889d30e43e2b47706c143f5bc6b7": "RESERVED",
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "FINALIZED"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-JlXm6H/unknown/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "slots": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "UNKNOWN"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-JlXm6H/custody/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "slots": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "RESERVED"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-JlXm6H/crash/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-JlXm6H/race/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "slots": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "f8c1ae0d977b1b3a857b63e66396f72161e0998656154b11c7c2542f4d6b0628": "RESERVED"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-JlXm6H/rpc-budget/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 3,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "9ed64431a318411ec0cfb3f245fda9d8a984146607647607fcf138c4aa7deb1e",
+        "states": {
+          "solana": {
+            "in_flight": null,
+            "last_start_ms": 1793640401000,
+            "last_event_ms": 1793640401000,
+            "next_allowed_at_ms": 1793640402000,
+            "manual_block": false
+          },
+          "onfinality": {
+            "in_flight": null,
+            "last_start_ms": 1793640402000,
+            "last_event_ms": 1793640402000,
+            "next_allowed_at_ms": 1793640403000,
+            "manual_block": false
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-JlXm6H/audit/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "slots": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "UNKNOWN"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/revision-tests-mS2Y1e/refresh/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 2,
+      "slots": 1,
+      "unsigned_revisions": 2,
+      "fee_reserved_lamports": "10000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "OBSOLETE",
+        "9971fd3df387ecfac9dfddf5333683bfbebb8e06a8b33aac0568c593b254a5c0": "UNKNOWN"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/revision-tests-mS2Y1e/possible-release/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "slots": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 1,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "UNKNOWN"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/revision-tests-mS2Y1e/semantic/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "slots": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "RESERVED"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/revision-tests-mS2Y1e/committed/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "slots": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 0,
+      "native_signing_events": 0,
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "RESERVED"
+      },
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/rpc-tests-FfWPaM/serialized/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 3,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "94244015bc6e9a0e2453a3831c8966f93aa46f5f4bb6684434028685356cd5cd",
+        "states": {
+          "solana": {
+            "in_flight": null,
+            "last_start_ms": 1793640401000,
+            "last_event_ms": 1793640401000,
+            "next_allowed_at_ms": 1793640402000,
+            "manual_block": false
+          },
+          "onfinality": {
+            "in_flight": null,
+            "last_start_ms": 1793640400000,
+            "last_event_ms": 1793640400000,
+            "next_allowed_at_ms": 1793640401000,
+            "manual_block": false
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/rpc-tests-FfWPaM/manual-403/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 1,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "981f3ce363033acda7d51dcc6a59bbe95ea77924abf5c70e04938880defa2ea8",
+        "states": {
+          "solana": {
+            "in_flight": null,
+            "last_start_ms": 1793640400000,
+            "last_event_ms": 1793640400000,
+            "next_allowed_at_ms": 1793640520000,
+            "manual_block": true
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/rpc-tests-FfWPaM/manual-429/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 1,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "36d90f540155c87bb6c0fa6c42f2d16d1bc8c0df98b531c58eabfe364b03f56e",
+        "states": {
+          "solana": {
+            "in_flight": null,
+            "last_start_ms": 1793640400000,
+            "last_event_ms": 1793640400000,
+            "next_allowed_at_ms": 1793640520000,
+            "manual_block": true
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/rpc-tests-FfWPaM/backoff/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 1,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "0a2f95b54fbbbaa73a2cc19d576b3ada020bc8d442a9fbe03eb2bd07d9915628",
+        "states": {
+          "solana": {
+            "in_flight": null,
+            "last_start_ms": 1793640400000,
+            "last_event_ms": 1793640400000,
+            "next_allowed_at_ms": 1793640520000,
+            "manual_block": false
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/rpc-tests-FfWPaM/transport-error/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 1,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "8e6dd844f9be5b855b8372ec9fc9102f1b7ceb46bfd76280f1172e89c0c8b24c",
+        "states": {
+          "onfinality": {
+            "in_flight": null,
+            "last_start_ms": 1793640400000,
+            "last_event_ms": 1793640400000,
+            "next_allowed_at_ms": 1793640460000,
+            "manual_block": false
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/rpc-tests-FfWPaM/duplicate/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 1,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "ab309bcf1f235ae7276ca77b1b94af73767f329da4922d07a4f9f14beddcf6f8",
+        "states": {
+          "solana": {
+            "in_flight": null,
+            "last_start_ms": 1793640400000,
+            "last_event_ms": 1793640400000,
+            "next_allowed_at_ms": 1793640460000,
+            "manual_block": false
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/rpc-tests-FfWPaM/utf8/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 1,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "f771f0732eedcf97380e2b4f475dea357abc42c9234a772c33ae561cefc708a4",
+        "states": {
+          "solana": {
+            "in_flight": null,
+            "last_start_ms": 1793640400000,
+            "last_event_ms": 1793640400000,
+            "next_allowed_at_ms": 1793640460000,
+            "manual_block": false
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/rpc-tests-FfWPaM/cap/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 1,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "91864c32abd8154a752b2b91e6f9ef88ba1a3e848dfe3fb6ff8591e8c333574e",
+        "states": {
+          "solana": {
+            "in_flight": null,
+            "last_start_ms": 1793640400000,
+            "last_event_ms": 1793640400000,
+            "next_allowed_at_ms": 1793640460000,
+            "manual_block": false
+          }
+        }
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/rpc-tests-FfWPaM/process-fence/signer.sqlite",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "slots": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "fixture_signatures": 0,
+      "real_signatures": 0,
+      "release_start_simulation_events": 0,
+      "provider_calls_fixture_reservations": 1,
+      "native_signing_events": 0,
+      "states": {},
+      "provider_policy": {
+        "audit_tip": "3a970f9ca32f6598ebdddcadd1e8a875d958dbed693bf89fdb432df96b033d46",
+        "states": {
+          "solana": {
+            "in_flight": 1,
+            "last_start_ms": 1793640400000,
+            "last_event_ms": 1793640400000
+          }
+        }
+      }
+    }
+  ],
+  "readiness": {
+    "version": "p30-devnet-bridge-readiness-v1",
+    "scope": "devnet-rehearsal",
+    "candidate_sha256": "ac7067ccd66c3462456c7daaf6e357c81ef086dec9ad761fd6a564d00bec62db",
+    "authority": "none",
+    "pending": [
+      "READ_ONLY_ACQUISITION_GO_REQUIRED",
+      "CONCRETE_HUMAN_AUTHORITY_APPROVAL_REQUIRED"
+    ],
+    "official_store_exists": false,
+    "operational_main_service": "unavailable",
+    "submission": "not_implemented"
+  },
+  "effects": {
+    "operational_key_reads": 0,
+    "configured_evaluator_signatures": 0,
+    "actual_rpc_requests": 0,
+    "chain_submissions": 0,
+    "SDK_or_Rust_builds": 0,
+    "deployments": 0,
+    "commits": 0,
+    "pushes": 0,
+    "disposable_memory_crypto_fixtures": true,
+    "internal_release_start_role_simulation_events": 1,
+    "official_store_created": false
+  },
+  "historical_images": {
+    "evidence": "program-data-response-measurement.json",
+    "fresh_attestation": false
+  },
+  "limits": [
+    "The automatic DB evidence resolver is implemented. The reviewed backend profile and executable pins and live source integration remain pending.",
+    "Fixed RPC URLs and separate read-only GO remain absent.",
+    "Concrete human semantic authority grant and fixed evaluator path remain absent.",
+    "No real-network or operational-key success path was exercised; this does not prove the app-live BTC journey is connected."
+  ],
+  "final_subset_rechecks": [
+    {
+      "scope": "final concrete DTO/nonce/quantity/SDK/Clock",
+      "groups": 5,
+      "passed": 5,
+      "failed": 0,
+      "tap": "tests-final-alignment.tap"
+    },
+    {
+      "scope": "final immutable receipt recovery/policy/store",
+      "groups": 11,
+      "passed": 11,
+      "failed": 0,
+      "tap": "tests-final-recovery.tap"
+    },
+    {
+      "scope": "final lossless bounded parser/provider transport",
+      "groups": 7,
+      "passed": 7,
+      "failed": 0,
+      "tap": "tests-final-transport.tap"
+    },
+    {
+      "scope": "final resolver/recovery plus existing affected bridge, revision and CLI groups",
+      "groups": 25,
+      "passed": 25,
+      "failed": 0,
+      "tap": "tests-final-resolver-recovery.tap",
+      "note": "Includes five new checks. Final six-check evidence supersedes that portion."
+    },
+    {
+      "scope": "final DB capture binding and keyless recovery",
+      "groups": 6,
+      "passed": 6,
+      "failed": 0,
+      "tap": "tests-final-recovery-evidence.tap"
+    }
+  ],
+  "distinct_group_count": 35,
+  "graph_maintenance": {
+    "command": "graphify update .",
+    "mode": "AST only, no LLM/semantic API",
+    "exit_code": 0,
+    "nodes": 1152,
+    "edges": 2238,
+    "communities": 67
+  },
+  "whole_close_wire_recheck": {
+    "tap": "tests-whole-close-wire.tap",
+    "groups": 33,
+    "passed": 33,
+    "failed": 0,
+    "wire_target_nonce": 0,
+    "required_finalized_market_nonce": 1,
+    "checks": [
+      "SDK-encoded wire0 accepted",
+      "SDK-encoded wire1 rejected",
+      "missing or unfinalized predecessor rejected",
+      "matching finalized predecessor accepted"
+    ]
+  },
+  "stage_grant_recheck": {
+    "tap": "tests-stage-grants.tap",
+    "groups": 35,
+    "passed": 35,
+    "failed": 0,
+    "detached_crypto": "disposable human key only",
+    "real_cli": "default-off readiness and exact prepared identity",
+    "verified": [
+      "Market grant without Close job",
+      "expired Market grant can serve as historical predecessor",
+      "Close deadline and quantity scope cannot widen",
+      "wrong retained identity/digest rejected",
+      "altered grant bytes and wrong signature domain rejected"
+    ]
+  },
+  "static_bootstrap": {
+    "backend_review_sha256": "238020255e43ab17b0b63623628b551beff70e1e069a7db155d642906a5e8756",
+    "pin_file_sha256": "7ccd1a41ed169a52d35095c12f05bd78c08199328f90d9e94ae02cab6570af84",
+    "custody_config_sha256": null,
+    "observation_plan_sha256": null,
+    "groups_passed": 16,
+    "tap": "tests-static-bootstrap.tap",
+    "signer_run_cap": {
+      "total": 64,
+      "per_operator": 32
+    },
+    "prepurchase_read_authorized": false
+  }
+}

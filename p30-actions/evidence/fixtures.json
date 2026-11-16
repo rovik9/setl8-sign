@@ -1,0 +1,655 @@
+{
+  "fixture_semantics": "opaque action bytes; labels are untrusted purpose claims, not encoded P30 actions",
+  "authority_use": false,
+  "generated_signatures": 0,
+  "key_files_read": 0,
+  "rpc_requests": 0,
+  "candidate_builds_or_imports": 0,
+  "proposed_caps": {
+    "version": "p30-finite-action-review-v1",
+    "review_only": true,
+    "max_actions": 3,
+    "max_journal_batches": 2,
+    "max_phase_actions": 1,
+    "max_fee_lamports": "10000",
+    "max_run_fee_lamports": "30000",
+    "max_rent_lamports": "0",
+    "priority_micro_lamports": "0",
+    "max_evidence_ms": 15000,
+    "max_context_bytes": 16384,
+    "max_compute_units": 1400000,
+    "permitted_formats": [
+      "legacy"
+    ],
+    "source_manifest_sha256": "d6272ac2e7f84fcdb904490bf1c9935de117313f0771a56ceee86365363651fd"
+  },
+  "observations": [
+    {
+      "expected": null,
+      "structural_binding_checks_passed": true,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": true,
+      "claimed_purpose": "confirm_pass",
+      "decoded_action": null,
+      "reasons": [
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": true,
+      "claimed_purpose": "reject_pass",
+      "decoded_action": null,
+      "reasons": [
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": true,
+      "claimed_purpose": "report_fail",
+      "decoded_action": null,
+      "reasons": [
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": true,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "GENESIS_IDENTITY_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "GENESIS_IDENTITY_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "GENESIS_IDENTITY_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "GENESIS_IDENTITY_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PROGRAM_IMAGE_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "PROGRAM_IMAGE_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PROGRAM_IMAGE_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "PROGRAM_IMAGE_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "CONFIG_IDENTITY_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "CONFIG_IDENTITY_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "CONFIG_IDENTITY_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "CONFIG_IDENTITY_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "CONFIGURED_EVALUATOR_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "CONFIGURED_EVALUATOR_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "JOURNAL_HEAD_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "JOURNAL_HEAD_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "JOURNAL_HEAD_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "JOURNAL_HEAD_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "FRESH_CONTEXT_REQUIRED",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "FRESH_CONTEXT_REQUIRED",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "BLOCKHASH_EVIDENCE_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "BLOCKHASH_EVIDENCE_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "REAL_AUTHORITY_CONTEXT_UNSUPPORTED",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "REAL_AUTHORITY_CONTEXT_UNSUPPORTED",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "INVALID_FIELDS",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "INVALID_FIELDS",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "CONFIGURED_EVALUATOR_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "CONFIGURED_EVALUATOR_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "FINITE_ACTION_BOUND",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "finalize_pass",
+      "decoded_action": null,
+      "reasons": [
+        "PURPOSE_OUT_OF_SCOPE",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "DRAFT_CAP_RELAXATION",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "DRAFT_CAP_RELAXATION",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "FEE_OR_RENT_CAP",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "FEE_OR_RENT_CAP",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": null,
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "FEE_OR_RENT_CAP",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PRIORITY_PRICE_NOT_ZERO",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "PRIORITY_PRICE_NOT_ZERO",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PURPOSE_OUT_OF_SCOPE",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "open_account",
+      "decoded_action": null,
+      "reasons": [
+        "PURPOSE_OUT_OF_SCOPE",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PURPOSE_OUT_OF_SCOPE",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "settle_claims",
+      "decoded_action": null,
+      "reasons": [
+        "PURPOSE_OUT_OF_SCOPE",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PURPOSE_OUT_OF_SCOPE",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "begin_heartbeat",
+      "decoded_action": null,
+      "reasons": [
+        "PURPOSE_OUT_OF_SCOPE",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PURPOSE_OUT_OF_SCOPE",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "set_evaluator",
+      "decoded_action": null,
+      "reasons": [
+        "PURPOSE_OUT_OF_SCOPE",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PURPOSE_OUT_OF_SCOPE",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "transfer",
+      "decoded_action": null,
+      "reasons": [
+        "PURPOSE_OUT_OF_SCOPE",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PURPOSE_OUT_OF_SCOPE",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "mint",
+      "decoded_action": null,
+      "reasons": [
+        "PURPOSE_OUT_OF_SCOPE",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PURPOSE_OUT_OF_SCOPE",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "__proto__",
+      "decoded_action": null,
+      "reasons": [
+        "PURPOSE_OUT_OF_SCOPE",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "PURPOSE_OUT_OF_SCOPE",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "constructor",
+      "decoded_action": null,
+      "reasons": [
+        "PURPOSE_OUT_OF_SCOPE",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "LOOKUP_PROFILE_UNREVIEWED",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "LOOKUP_PROFILE_UNREVIEWED",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "LEV_PROGRAM_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "LEV_PROGRAM_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "MESSAGE_TRAILING_BYTES",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "MESSAGE_TRAILING_BYTES",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "MESSAGE_HASH_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "MESSAGE_HASH_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "EXACT_INSTRUCTION_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "EXACT_INSTRUCTION_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "ORDERED_ACCOUNT_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "ORDERED_ACCOUNT_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "ACCOUNT_PRIVILEGE_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "ACCOUNT_PRIVILEGE_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "COMPUTE_PROGRAM_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "COMPUTE_PROGRAM_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "ONE_ACCOUNT_SCOPE_MISMATCH",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "ONE_ACCOUNT_SCOPE_MISMATCH",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    },
+    {
+      "expected": "OWNER_CLAIMED_COMPLETED_ACCOUNT_EXCLUDED",
+      "structural_binding_checks_passed": false,
+      "claimed_purpose": "post_journal",
+      "decoded_action": null,
+      "reasons": [
+        "OWNER_CLAIMED_COMPLETED_ACCOUNT_EXCLUDED",
+        "P30_ACTION_DECODER_NOT_CONNECTED",
+        "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+        "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+        "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+        "AUTHORITY_USE_NOT_AUTHORIZED"
+      ]
+    }
+  ],
+  "count": 45,
+  "stores_directory": "/Users/rovik/Documents/setl8-sign/p30-actions/data/review-pKq5mS"
+}

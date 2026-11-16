@@ -1,0 +1,26 @@
+[package]
+name = "setl8-sign-fixture-bridge"
+version = "0.1.0-dev.1"
+edition = "2021"
+rust-version = "1.94"
+publish = false
+
+[workspace]
+resolver = "2"
+
+[dependencies]
+anyhow = "=1.0.103"
+base64 = "=0.22.1"
+ed25519-dalek = { version = "=2.2.0", default-features = false, features = ["std"] }
+hex = "=0.4.3"
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.151"
+setl8-common = { path = "../../../setl8-back/crates/common" }
+setl8-publisher = { path = "../../../setl8-back/crates/publisher" }
+setl8-sdk = { version = "=0.1.0-dev.4", path = "../../../setl8-back/.deps/setl8-sdk-0.1.0-dev.4/crates/setl8-sdk" }
+
+[profile.dev]
+overflow-checks = true
+
+[lints.rust]
+unsafe_code = "forbid"

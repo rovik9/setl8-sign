@@ -1,0 +1,78 @@
+TAP version 13
+# (node:22267) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: positive unsigned prepare, durable duplicate with fresh observer context, and restart recovery consume one slot only
+ok 1 - positive unsigned prepare, durable duplicate with fresh observer context, and restart recovery consume one slot only
+  ---
+  duration_ms: 50.548959
+  type: 'test'
+  ...
+# Subtest: two post_journal slots enforce Market finality then whole Close; no third or phase action
+ok 2 - two post_journal slots enforce Market finality then whole Close; no third or phase action
+  ---
+  duration_ms: 64.023292
+  type: 'test'
+  ...
+# Subtest: unknown outcome, expired context and different account/run/fence cannot unlock a slot or replacement
+ok 3 - unknown outcome, expired context and different account/run/fence cannot unlock a slot or replacement
+  ---
+  duration_ms: 66.463834
+  type: 'test'
+  ...
+# Subtest: exact deployment, bytes, semantic journal, accounts, trust roles, fees and purpose are independently refused
+ok 4 - exact deployment, bytes, semantic journal, accounts, trust roles, fees and purpose are independently refused
+  ---
+  duration_ms: 10.247792
+  type: 'test'
+  ...
+# Subtest: different operator slots/heights are valid; stale/future evidence, invalid chosen blockhash and source floor are not
+ok 5 - different operator slots/heights are valid; stale/future evidence, invalid chosen blockhash and source floor are not
+  ---
+  duration_ms: 1.934625
+  type: 'test'
+  ...
+# Subtest: strict backend byte mapping rehashes original bytes and wallet packet; ns floors conservatively and fence matches independent golden
+ok 6 - strict backend byte mapping rehashes original bytes and wallet packet; ns floors conservatively and fence matches independent golden
+  ---
+  duration_ms: 6.017791
+  type: 'test'
+  ...
+# Subtest: async fixed-local adapter re-resolves exact trusted wire and rejects changed work; reviewed bootstrap cannot be faked by caller flags
+ok 7 - async fixed-local adapter re-resolves exact trusted wire and rejects changed work; reviewed bootstrap cannot be faked by caller flags
+  ---
+  duration_ms: 1.835666
+  type: 'test'
+  ...
+# Subtest: fixture or unapproved release never reads a key; crypto primitive uses disposable memory-only key and exact bytes
+ok 8 - fixture or unapproved release never reads a key; crypto primitive uses disposable memory-only key and exact bytes
+  ---
+  duration_ms: 40.621292
+  type: 'test'
+  ...
+# Subtest: SQLite atomic crash rollback and concurrent account competition preserve a single reservation
+ok 9 - SQLite atomic crash rollback and concurrent account competition preserve a single reservation
+  ---
+  duration_ms: 214.572625
+  type: 'test'
+  ...
+# Subtest: durable finite read budget survives restart and unreviewed RPC bootstrap performs no network
+ok 10 - durable finite read budget survives restart and unreviewed RPC bootstrap performs no network
+  ---
+  duration_ms: 72.19725
+  type: 'test'
+  ...
+# Subtest: immutable audit/counts reject SQL edits; restart never recycles unknown reservations or creates signatures
+ok 11 - immutable audit/counts reject SQL edits; restart never recycles unknown reservations or creates signatures
+  ---
+  duration_ms: 51.350084
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 687.886875

@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "identity": "fccc73fa7be709535d4691f6395dce0f582476aff3dd2fad87bfc8b61e0c8582",
+  "verification": {
+    "accepted": true,
+    "hash_matches": true,
+    "message_sha256": "edce8c42d8c98934b280ce0919dc7b1c706837c16961cb900456ba0186332d57",
+    "message_size": 391,
+    "recompiled": false,
+    "signature_valid": true,
+    "synthetic": true,
+    "verifier": "ed25519-dalek-2.2.0-verify_strict",
+    "version": "setl8-sign-rust-verified-v1"
+  },
+  "preservation": {
+    "files": 42,
+    "unchanged": true,
+    "original_manifest_sha256": "5110805d2ba67f28fb8a1d772e6f94c689e6ed64ff8f71acf7fdeda4a8b5d20c"
+  }
+}

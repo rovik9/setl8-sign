@@ -1,0 +1,42 @@
+TAP version 13
+# (node:14216) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unsigned refresh preserves every exact revision, fences obsolete attempts, and retains one slot and fee reservation
+ok 1 - unsigned refresh preserves every exact revision, fences obsolete attempts, and retains one slot and fee reservation
+  ---
+  duration_ms: 81.550375
+  type: 'test'
+  ...
+# Subtest: a simulated durable release-start fences unsigned replacement, and restart conservatively recovers UNKNOWN without key access
+ok 2 - a simulated durable release-start fences unsigned replacement, and restart conservatively recovers UNKNOWN without key access
+  ---
+  duration_ms: 68.098542
+  type: 'test'
+  ...
+# Subtest: fixed first-run nonce and quantity semantics reject allocator drift or a changed durable job during refresh
+ok 3 - fixed first-run nonce and quantity semantics reject allocator drift or a changed durable job during refresh
+  ---
+  duration_ms: 44.113708
+  type: 'test'
+  ...
+# Subtest: committed source evidence may age while publication context stays fresh; waiting for finalized Clock never consumes a job
+ok 4 - committed source evidence may age while publication context stays fresh; waiting for finalized Clock never consumes a job
+  ---
+  duration_ms: 41.807792
+  type: 'test'
+  ...
+# Subtest: real dev6 typed instruction validator preserves serialized bytes and journal hash; ABI fixture is never a signable A1 job
+ok 5 - real dev6 typed instruction validator preserves serialized bytes and journal hash; ABI fixture is never a signable A1 job
+  ---
+  duration_ms: 61.57325
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 442.864875

@@ -1,0 +1,20 @@
+{
+  "authority": "disposable-synthetic-fixture-only",
+  "chain_observations": "none",
+  "identity": "1363eb563338b284a0c579c5aba9cb5ca481df12453b0772e2796bd561e6073a",
+  "message_sha256": "7a24e60a1c6aae5292d8787b2c6e9470a97a20d71ec12c2fcf157f01f500ed4a",
+  "context_sha256": "d09cd072027d847b04ea5697246ab277490ae1d4d2d899548c483399fc36b3a6",
+  "signature_verified": true,
+  "byte_change_rejected": true,
+  "context_change_rejected": true,
+  "conflicting_identity_rejected": true,
+  "duplicate_retry": true,
+  "state": "FIXTURE_SIGNATURE",
+  "integrity": "ok",
+  "mode": "fixture",
+  "decisions": 2,
+  "fixture_signatures": 2,
+  "admission": "open",
+  "audit_sequence": 8,
+  "audit_tip": "a0274b8ff6dbe62adfec31929e18d1cfbe9c75f2c9901d46d40186b5fa545879"
+}

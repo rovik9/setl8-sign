@@ -1,0 +1,27 @@
+{
+  "scope": "P30 public tuple for review-only structural checks; no authority authorization",
+  "source_sha256": "d6272ac2e7f84fcdb904490bf1c9935de117313f0771a56ceee86365363651fd",
+  "cluster": "devnet",
+  "compute_program_hex": "0306466fe5211732ffecadba72c39be7bc8ce5bbc5f7126b2c439b3a40000000",
+  "excluded_owner_claimed_completed_account_hex": "866fe9d30897a81d787a5653f481d2a432d4f4fed2d018a0898d464c7427ec49",
+  "genesis_hash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "genesis_hex": "ce59db5080fc2c6d3bcf7ca90712d3c2e5e6c28f27f0dfbb9953bdb0894c03ab",
+  "lev": {
+    "id": "HmkvQfgCMnihGzdZE1FTKVacZN76JS9bfEu2QBJBAdvY",
+    "address_hex": "f93235364f83784b9a2010531f64f264710c7155a2850ec80c6595a7a6165fd9",
+    "image_sha256": "03b0333240a531af718f297d803d512efaf2cb5cd1edf21712e0734e179343ee",
+    "size_bytes": 862704
+  },
+  "vault": {
+    "id": "qmeDsSeK7eFSU8aNoqLFJxZstoMA3EgMrcsuMFjsF2Z",
+    "address_hex": "0c7e5afd8494e365b33d43cf56a40244ba7d3617c4d2b6b52247915fd779ba82",
+    "image_sha256": "ef6bbe719c466006795c43eb1cf708a9e1fec42c92b4e29e7c66a9bf61a0f15c",
+    "size_bytes": 535712
+  },
+  "config_hex": "a30a8876f4f288396df62a603566b9af79652028181f6f5105e0ff7d9c8d661f",
+  "ruleset_hex": "05713dae156174da1f1a3f9cc6175a7af6bf08f0cd3993649b45ab541648387a",
+  "evaluator_public_key": "9kSc8VXbUgRKwxcVaqBPnraZzE5eLT2cGP8bcqy7Kpb7",
+  "evaluator_hex": "81fe6c31827a621d54dbbdb1461c9c7bc3b8da2bea22161cf3134ed71c924506",
+  "lookup_table": null,
+  "authority_use_authorized": false
+}

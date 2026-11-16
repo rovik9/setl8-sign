@@ -1,0 +1,46 @@
+{
+  "purpose": "Public P30 reference only; not signer authorization",
+  "proposed_profile_id": "p30-devnet-2026-10-31-v1",
+  "format": "setl8-lev-trading-devnet-deployment",
+  "version": 1,
+  "cluster": "devnet",
+  "genesis_hash": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+  "programs": {
+    "lev": {
+      "id": "HmkvQfgCMnihGzdZE1FTKVacZN76JS9bfEu2QBJBAdvY",
+      "sha256": "03b0333240a531af718f297d803d512efaf2cb5cd1edf21712e0734e179343ee",
+      "size_bytes": 862704
+    },
+    "vault": {
+      "id": "qmeDsSeK7eFSU8aNoqLFJxZstoMA3EgMrcsuMFjsF2Z",
+      "sha256": "ef6bbe719c466006795c43eb1cf708a9e1fec42c92b4e29e7c66a9bf61a0f15c",
+      "size_bytes": 535712
+    }
+  },
+  "admins": {
+    "lev_a": "AbJ7iwVVrZHjkVgHmuKgUVdYW3qVRjLZNKnKECYR6Shf",
+    "lev_b": "BFbW5FYZTkUcJdxcxCDW4XM9rz4kgb4VatYEKR1bfitJ",
+    "vault_a": "HiB78C1x7TMsHzkAzvxwaVGvkFCPFdxy4WzcV2NmE9i2",
+    "vault_b": "2hdsCzasnWDo96STaZYNWaFUoHWt5qLQGrMTwGqU5HtH",
+    "upgrade_authority": "GxDJcsyKDk7iS3eAhDGigsTWmuBvzY5z8WkNhVPP2a9p"
+  },
+  "accounts": {
+    "config": "BySmg4NH3BJfBgZcPFSGJP3acRmqySGE2LvNk8GUF8xn",
+    "ruleset": "NFByy5LbVEvHCuEcuC1WVpZ5ModpNQb4nEXYdNhBTmj",
+    "sector_authority": "4RFsP8wDuZee6LbaSjShA8eqgt8oEfcRUW1bQKCgjSKe",
+    "event_authority": "6VHXUR9bt5VL9kx913utojQXXsmthiiWj3T1USvjQCZy",
+    "vault_state": "G7qpP8L2kXGP7VYuvhioEQLEuWxUngxDmxqxEqnpUCbT",
+    "product_registry": "FUVukP8gz8kpxXXt3UbE4C3UCAcp31gRMqEacQvUP9pv",
+    "usdc_pool": "UjqJZRCALei1whzfLJbX3J5p22hRyYrVF7v3xNPiKPi",
+    "usdt_pool": "HEhuquTgApHjVcAxtJ1HoURfru9WU8T9fUqhVGTRsuvF"
+  },
+  "test_mints": {
+    "usdc": "2kBKxj3TYz2UbQfVcJ5xBbWscC5hrALq7MLzJi3c1fTx",
+    "usdt": "9qfVj2AgFpWVM4jowh2nNkQHcjKECPhJnWbkW9y71BVo",
+    "decimals": 6
+  },
+  "lookup_table": null,
+  "authority_imported": false,
+  "evaluator_object_imported": false,
+  "source_sha256": "ccce15b4f0d25b5e6a93c43813f0d553cae4c02ea6cd702de54c3ea5aa4ecf54"
+}

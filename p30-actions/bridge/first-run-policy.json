@@ -1,0 +1,29 @@
+{
+  "version": "p30-first-run-btc-journal-v1",
+  "market": {
+    "market_id": 0,
+    "nonce": 1,
+    "qty_min_units": "200",
+    "qty_step_units": "200",
+    "qty_max_units": "10000",
+    "required_chain_start_sequence": "0"
+  },
+  "whole_close": {
+    "market_id": 0,
+    "nonce": 2,
+    "wire_target_nonce": 0,
+    "predecessor_market_nonce": 1,
+    "qty_units": "0",
+    "prerequisite": "exact retained Market1 receipt and independently finalized matching journal head"
+  },
+  "max_journal_jobs": 2,
+  "max_unsigned_revisions_per_job": 4,
+  "fee_cap_lamports": "10000",
+  "run_fee_cap_lamports": "20000",
+  "priority_micro_lamports": "0",
+  "rent_lamports": "0",
+  "max_run_ms": 3600000,
+  "max_chain_observation_age_ms": 15000,
+  "unknown_or_conflicting_reference": "exact recovery only; no increment, relabel, recycle, or signature replacement",
+  "authority_grant": "absent; implementation proposal only"
+}

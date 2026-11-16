@@ -1,0 +1,72 @@
+{
+  "fixture_services_only": true,
+  "actual_key_reads": 0,
+  "actual_signatures": 0,
+  "actual_rpc": 0,
+  "submission": 0,
+  "observed": [
+    {
+      "case": "pre-grant",
+      "result": {
+        "version": "p30-devnet-bridge-error-v1",
+        "status": "blocked",
+        "identity": "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d",
+        "message_sha256": "6b506c8caf6440d7de021628ff8a87c43e0106f665c593ffeda57f855606f4ff",
+        "authority_release": "not_started",
+        "signature": null,
+        "submission": "not_performed",
+        "reasons": [
+          "CONCRETE_HUMAN_AUTHORITY_APPROVAL_REQUIRED"
+        ]
+      }
+    },
+    {
+      "case": "post-release-exception",
+      "result": {
+        "version": "p30-devnet-bridge-error-v1",
+        "status": "reconciliation_required",
+        "identity": "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d",
+        "message_sha256": "6b506c8caf6440d7de021628ff8a87c43e0106f665c593ffeda57f855606f4ff",
+        "authority_release": "unknown",
+        "signature_status": "unknown",
+        "submission": "unknown",
+        "automatic_resign": false,
+        "reasons": [
+          "RELEASE_OR_RECONCILIATION_UNCERTAIN"
+        ]
+      }
+    },
+    {
+      "case": "post-release-output-error",
+      "result": {
+        "version": "p30-devnet-bridge-error-v1",
+        "status": "reconciliation_required",
+        "identity": "9971fd3df387ecfac9dfddf5333683bfbebb8e06a8b33aac0568c593b254a5c0",
+        "message_sha256": "6b506c8caf6440d7de021628ff8a87c43e0106f665c593ffeda57f855606f4ff",
+        "authority_release": "unknown",
+        "signature_status": "unknown",
+        "submission": "unknown",
+        "automatic_resign": false,
+        "reasons": [
+          "RESULT_DELIVERY_UNCERTAIN"
+        ]
+      }
+    },
+    {
+      "case": "reconcile-output-error",
+      "result": {
+        "version": "p30-devnet-bridge-error-v1",
+        "status": "reconciliation_required",
+        "identity": "abababababababababababababababababababababababababababababababab",
+        "message_sha256": null,
+        "authority_release": "unknown",
+        "signature_status": "unknown",
+        "submission": "unknown",
+        "automatic_resign": false,
+        "reasons": [
+          "RESULT_DELIVERY_UNCERTAIN"
+        ]
+      }
+    }
+  ]
+}

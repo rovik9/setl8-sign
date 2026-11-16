@@ -1,0 +1,132 @@
+{
+  "scope": "Review-only finite P30 refusal policy. Actual DEVNET execution/settlement connection remains unimplemented.",
+  "checked_at_utc": "2026-11-02T17:24:23.998Z",
+  "node": "v22.23.2",
+  "activation_authorized": false,
+  "authority": "none",
+  "status": "unavailable",
+  "decoded_action": null,
+  "validation": {
+    "syntax_checks": [
+      "node --check p30-actions/preflight.mjs",
+      "node --check p30-actions/preflight.test.mjs"
+    ],
+    "focused_test_command": "node --test p30-actions/preflight.test.mjs",
+    "latest_completed_run": {
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "provenance": "Observed successful final invocation before checkpoint compaction; not rerun on resume.",
+      "raw_latest_stdout_persisted": false
+    },
+    "retained_tap": {
+      "path": "p30-actions/evidence/tests.tap",
+      "tests": 6,
+      "pass": 6,
+      "fail": 0,
+      "provenance": "Raw capture from preceding successful focused run; predates the two additional prototype-name refusal cases. It is intentionally retained without rewriting it as a later run."
+    },
+    "fixtures": {
+      "count": 45,
+      "structural_matches_still_unavailable": 5,
+      "structural_refusal_cases": 40,
+      "semantics": "Opaque application bytes; untrusted purpose labels. No encoded P30 action or semantic authorization."
+    },
+    "rerun_on_resume": false
+  },
+  "preservation": {
+    "protected_file_count": 142,
+    "changed": [],
+    "missing": [],
+    "details": "p30-actions/evidence/preservation-after.json"
+  },
+  "read_only_latest_store_audits": [
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30-actions/data/review-pKq5mS/review-ledger",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 4,
+      "audit_tip": "cd9b83dc86249bfd32d6268fbd35dc48479de7ae7732c9c5d9a611aeb6e48120",
+      "signing_started_events": 0,
+      "signature_events": 0,
+      "audit_kinds": [
+        "DECISION",
+        "CONFLICT",
+        "CONFLICT",
+        "CONFLICT"
+      ]
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30-actions/data/review-pKq5mS/existing-operational",
+      "read_only": true,
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 1,
+      "audit_tip": "5ed660105f107fc585e25cc9c93f8eee8735c9b0d0d2b6c7ba0d7de2011ea19a",
+      "signing_started_events": 0,
+      "signature_events": 0,
+      "audit_kinds": [
+        "DECISION"
+      ]
+    }
+  ],
+  "proposed_unapproved_caps": {
+    "version": "p30-finite-action-review-v1",
+    "review_only": true,
+    "max_actions": 3,
+    "max_journal_batches": 2,
+    "max_phase_actions": 1,
+    "max_fee_lamports": "10000",
+    "max_run_fee_lamports": "30000",
+    "max_rent_lamports": "0",
+    "priority_micro_lamports": "0",
+    "max_evidence_ms": 15000,
+    "max_context_bytes": 16384,
+    "max_compute_units": 1400000,
+    "permitted_formats": [
+      "legacy"
+    ],
+    "source_manifest_sha256": "d6272ac2e7f84fcdb904490bf1c9935de117313f0771a56ceee86365363651fd"
+  },
+  "mandatory_blockers": [
+    "P30_ACTION_DECODER_NOT_CONNECTED",
+    "CANONICAL_ACTION_STATE_NOT_CONNECTED",
+    "INDEPENDENT_IDENTITY_OBSERVER_NOT_CONNECTED",
+    "FINITE_RUN_FENCED_RESERVATION_NOT_CONNECTED",
+    "AUTHORITY_USE_NOT_AUTHORIZED"
+  ],
+  "actions_performed": {
+    "real_key_files_read": 0,
+    "real_authority_signatures": 0,
+    "rpc_requests": 0,
+    "chain_submissions": 0,
+    "action_candidate_builds_or_imports": 0,
+    "rust_builds": 0,
+    "canonical_or_vendor_changes": 0,
+    "deployments": 0,
+    "commits": 0,
+    "pushes": 0
+  },
+  "manifest": {
+    "sha256": "d6272ac2e7f84fcdb904490bf1c9935de117313f0771a56ceee86365363651fd",
+    "independently_verified_chain_receipts": false,
+    "owner_claimed_completed_A1_excluded": true,
+    "repeat_finalize_settle_or_funding_authorized": false
+  },
+  "graph_maintenance": {
+    "command": "graphify update .",
+    "mode": "AST-only, no semantic API",
+    "exit_code": 0,
+    "nodes": 518,
+    "edges": 915,
+    "communities": 32,
+    "skill_version_warning": "Installed skill 0.8.9 / package 0.8.10; update succeeded."
+  }
+}

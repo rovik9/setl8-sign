@@ -1,0 +1,12 @@
+{
+  "version": "setl8-sign-request-v1",
+  "backend_instance": "fixture-a6844377-fbe7-46d7-82ca-c097221c9b15",
+  "account": "8f1b27d32a80575f6997ec226ac3a4d91c78ba1154d5a9241234bbd08b1100b2",
+  "work_id": "1",
+  "attempt_id": "1",
+  "lease_epoch": "1",
+  "holder": "fixture-publisher",
+  "message_base64": "AQAGCGCsRPL5eKRtszJH/rOv7Id6haGphtjAa+ZE8qRJWDPzjxsn0yqAV19pl+wiasOk2Rx4uhFU1akkEjS70IsRALIDBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAHxJlfVQGn/emusEe5KBF4wJO5b4UpDqCYJe5nOvVo90TIM09ELkl4CBhQ42aH590kVfg98eiAEIoKiXo/3ftS0ktUj4JDjJN+TfCWIGz0OBC/h7CLV36uISuQ7tMMxlAPk1CvMzq4nluKsyau5JRddZPikcsEn1wRZhOD+YzUCr1YJRDd1XRTxpho9EObQxdCa9BDOQOjKvZtgqNtsZlKmhF1KcjV1pyExg3xuzHszPcJJR1ht2XDS8P8J58dEJtwICAAUCmCIEAAMHAAEEBQYDB1DWtpoL7zeutUQAAAABAAAAAAAAAL+RHFjXzti7lkclInmUijO6q3RJ9H2FQQxY2ha4UJOEAQAAAAIAAwABAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+  "message_sha256": "c015f04c49153293e5deb9cad469966e25ac914e378dc33e3d027dec66e35204",
+  "last_valid_block_height": "100"
+}

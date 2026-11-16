@@ -1,0 +1,15 @@
+{
+  "source_sha256": "d6272ac2e7f84fcdb904490bf1c9935de117313f0771a56ceee86365363651fd",
+  "generated_at": "2026-11-02T12:25:35Z",
+  "verification": "owner-public-claims-only; no independent finalized RPC verification performed here",
+  "account_A1": "A3ncHBKQRrRNKVaeH9WuhMmwZ22BNoKyeCFsxK6ZwpvU",
+  "claim": "71ufTEdhUJ8j7HUuyKvLSFWgtxPiL55vX7GsjYuYjCpW",
+  "finalize_pass": "PhXjSTyGCZfQ8aceuDXwbiWsGBCppcXTGDz6iXnFB4p2aQCVsA7tEkb915dNARwnFM8Zf3CbhKpSrC6RMvpPLye",
+  "begin_heartbeat": "49D7EhWDwaWBnAHiw5vWVVFhJTMgCBQMeYh88LHMYQ8YPzSoRFrVT7wVLfApbDT5hZxe4n89r4QYYo7kXmC9UoP4",
+  "settle_claims": "5pJzbJEzCQF553XDF8gZbeY2zyxoHCrtMKFAPra8rSNQRNA5tNFpYAyj5Qbdwnw2gxshjbYWNQTso8B16dJaoPet",
+  "finalize_heartbeat": "3WydkoKuJ4xagSJbLz62JgRV7dfr9CxnQovrntJ8veuYEX4Yppg3ufcQHLJJ5FyfcpYjR9jut6aU1sHEbjZ2LKgh",
+  "balance_before_micro_usdc": "99933736000",
+  "balance_after_micro_usdc": "100133736000",
+  "claimed_difference_micro_usdc": "200000000",
+  "action_policy": "Do not reuse A1 as pending/eligible; no re-finalization, re-settlement, extra funding or mint proposed. Read-history integration requires separate receipt verification."
+}

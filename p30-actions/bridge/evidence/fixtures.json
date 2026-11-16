@@ -1,0 +1,334 @@
+{
+  "fixture_semantics": "Opaque bytes + explicit offline adapters; not SDK P30 ABI packets or real chain outcomes.",
+  "backend_wire_sha256": "48b64b3918b008475cf30fdd26c422bfb555ac0b204d8e2465203535e6d09304",
+  "policy_sha256": "bc15ee26b9ff8ac83b96aaf5f8e38d2c0a64daf16ba56f0dc88956753d653c01",
+  "profile": {
+    "version": "p30-devnet-two-journal-semantic-v1",
+    "scope": "devnet-rehearsal",
+    "actions": [
+      "post_journal"
+    ],
+    "stages": [
+      "Market",
+      "Close"
+    ],
+    "max_transactions": 2,
+    "max_unsigned_revisions_per_job": 4,
+    "first_run_policy_sha256": "1a1ccdb0e7917c1299bccf0965a45c0809c0ea2c56076ac8eb5938f535fb0e78",
+    "fee_cap_lamports": "10000",
+    "run_fee_cap_lamports": "20000",
+    "rent_cap_lamports": "0",
+    "priority_micro_lamports": "0",
+    "max_context_age_ms": 15000,
+    "max_run_ms": 3600000,
+    "max_compute_units": 1400000,
+    "runtime_fingerprint": "27bfe9011f375831c59a45b8205b4e278c8c13fdde93155a5ba797dab292dd59",
+    "reference_sha256": "0de33de496d83196626c0710215d96dfac15ab0f660a624957667388996610cf"
+  },
+  "refusal_cases": [
+    "WORK_EVIDENCE_MISMATCH",
+    "PREPARED_FENCE_MISMATCH",
+    "OBSERVED_ACCOUNT_HEAD_MISMATCH",
+    "CANONICAL_RUNTIME_MISMATCH",
+    "RUN_OR_LEASE_EXPIRED",
+    "CONTEXT_EXPIRED",
+    "DEPLOYMENT_IDENTITY_MISMATCH",
+    "DEPLOYMENT_IDENTITY_MISMATCH",
+    "DEPLOYMENT_IDENTITY_MISMATCH",
+    "CONFIG_EVALUATOR_MISMATCH",
+    "CONFIG_EVALUATOR_MISMATCH",
+    "CONFIG_EVALUATOR_MISMATCH",
+    "FEE_OR_RENT_CAP",
+    "FEE_OR_RENT_CAP",
+    "OPERATOR_FEE_DISAGREEMENT",
+    "ROLE_SOURCE_MISMATCH",
+    "ROLE_SOURCE_MISMATCH",
+    "JOURNAL_ONLY",
+    "JOURNAL_ONLY",
+    "DECODER_IDENTITY_MISMATCH",
+    "DECODER_EXACT_BYTES",
+    "CANONICAL_BATCH_MISMATCH",
+    "ORDERED_ACCOUNTS_MISMATCH",
+    "PRIVILEGES_MISMATCH",
+    "INVALID_FIELDS",
+    "TWO_OPERATORS_REQUIRED",
+    "MESSAGE_TRAILING_BYTES",
+    "COMPLETED_A1_EXCLUDED",
+    "STALE_OR_FUTURE_EVIDENCE",
+    "STALE_OR_FUTURE_EVIDENCE",
+    "BLOCKHASH_INVALID_OR_EXPIRED",
+    "BLOCKHASH_INVALID_OR_EXPIRED",
+    "MIN_CONTEXT_SLOT_FLOOR"
+  ],
+  "store_summaries": [
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-G0UIYD/positive/signer.sqlite",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 1,
+      "audit_tip": "dc40bf67d66b9ecac73289800a1ca95e41484a6619bb93c80ccd34252942fa3f",
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      },
+      "scope": {
+        "account": "3131313131313131313131313131313131313131313131313131313131313131",
+        "candidate_sha256": "2947a5a875cbfd732b400701f9b7e4e2a9103f7870f8bba6516dfdf1db46aadb",
+        "created_at_ms": 1793640399000,
+        "expires_at_ms": 1793640460000,
+        "policy_sha256": "bc15ee26b9ff8ac83b96aaf5f8e38d2c0a64daf16ba56f0dc88956753d653c01",
+        "run_id": "a91b3eafa2b703d406619752d73c65fd320968c1a37f10fcd6c49991b429a300"
+      },
+      "transactions_reserved": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "real_signatures": 0,
+      "rehearsal_events": 1,
+      "rehearsal_audit_tip": "d2ad529e7d5fbdc9c389b46e24643a66f4e68c9a43e37222ea35fa23c79cafea",
+      "rpc_calls_reserved": 0,
+      "rpc_audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "RESERVED"
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-G0UIYD/pair/signer.sqlite",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 2,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 2,
+      "audit_tip": "69c0357d02863ef92e0427ddc3cb20aea4e51d52901b0e4c2113d6a017e664ab",
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      },
+      "scope": {
+        "account": "3131313131313131313131313131313131313131313131313131313131313131",
+        "candidate_sha256": "2947a5a875cbfd732b400701f9b7e4e2a9103f7870f8bba6516dfdf1db46aadb",
+        "created_at_ms": 1793640399000,
+        "expires_at_ms": 1793640460000,
+        "policy_sha256": "bc15ee26b9ff8ac83b96aaf5f8e38d2c0a64daf16ba56f0dc88956753d653c01",
+        "run_id": "a91b3eafa2b703d406619752d73c65fd320968c1a37f10fcd6c49991b429a300"
+      },
+      "transactions_reserved": 2,
+      "unsigned_revisions": 2,
+      "fee_reserved_lamports": "20000",
+      "real_signatures": 0,
+      "rehearsal_events": 3,
+      "rehearsal_audit_tip": "8dba0081908868b18ce937b91a23193bd9be713a79249bd46085a19f95c74073",
+      "rpc_calls_reserved": 0,
+      "rpc_audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "states": {
+        "6d585656b1dc0a21114ddd771fd1231976c7889d30e43e2b47706c143f5bc6b7": "RESERVED",
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "FINALIZED"
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-G0UIYD/unknown/signer.sqlite",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 2,
+      "audit_tip": "b36475378a9300a331842a38848f23be0c7786d60c3425a3d4b64f3dd6cefabd",
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      },
+      "scope": {
+        "account": "3131313131313131313131313131313131313131313131313131313131313131",
+        "candidate_sha256": "2947a5a875cbfd732b400701f9b7e4e2a9103f7870f8bba6516dfdf1db46aadb",
+        "created_at_ms": 1793640399000,
+        "expires_at_ms": 1793640460000,
+        "policy_sha256": "bc15ee26b9ff8ac83b96aaf5f8e38d2c0a64daf16ba56f0dc88956753d653c01",
+        "run_id": "a91b3eafa2b703d406619752d73c65fd320968c1a37f10fcd6c49991b429a300"
+      },
+      "transactions_reserved": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "real_signatures": 0,
+      "rehearsal_events": 2,
+      "rehearsal_audit_tip": "269abe2b07421f91e7a85936377355a3ffc466cb4c41195f3a6294288195eee5",
+      "rpc_calls_reserved": 0,
+      "rpc_audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "UNKNOWN"
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-G0UIYD/custody/signer.sqlite",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 1,
+      "audit_tip": "eb9bf1dc33c87e8ba615198ac88ae651765e5b2d90dde475e6cad60d3a9d7be8",
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      },
+      "scope": {
+        "account": "3131313131313131313131313131313131313131313131313131313131313131",
+        "candidate_sha256": "2947a5a875cbfd732b400701f9b7e4e2a9103f7870f8bba6516dfdf1db46aadb",
+        "created_at_ms": 1793640399000,
+        "expires_at_ms": 1793640460000,
+        "policy_sha256": "bc15ee26b9ff8ac83b96aaf5f8e38d2c0a64daf16ba56f0dc88956753d653c01",
+        "run_id": "a91b3eafa2b703d406619752d73c65fd320968c1a37f10fcd6c49991b429a300"
+      },
+      "transactions_reserved": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "real_signatures": 0,
+      "rehearsal_events": 1,
+      "rehearsal_audit_tip": "d2ad529e7d5fbdc9c389b46e24643a66f4e68c9a43e37222ea35fa23c79cafea",
+      "rpc_calls_reserved": 0,
+      "rpc_audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "RESERVED"
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-G0UIYD/crash/signer.sqlite",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 0,
+      "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      },
+      "scope": null,
+      "transactions_reserved": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "real_signatures": 0,
+      "rehearsal_events": 0,
+      "rehearsal_audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "rpc_calls_reserved": 0,
+      "rpc_audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "states": {}
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-G0UIYD/race/signer.sqlite",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 1,
+      "audit_tip": "2dc15d8fb7149483e833f06c29c55812bb5ed0b316a26095d6f48ff12b196fbe",
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      },
+      "scope": {
+        "account": "3131313131313131313131313131313131313131313131313131313131313131",
+        "candidate_sha256": "2947a5a875cbfd732b400701f9b7e4e2a9103f7870f8bba6516dfdf1db46aadb",
+        "created_at_ms": 1793640399000,
+        "expires_at_ms": 1793640460000,
+        "policy_sha256": "bc15ee26b9ff8ac83b96aaf5f8e38d2c0a64daf16ba56f0dc88956753d653c01",
+        "run_id": "a91b3eafa2b703d406619752d73c65fd320968c1a37f10fcd6c49991b429a300"
+      },
+      "transactions_reserved": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "real_signatures": 0,
+      "rehearsal_events": 1,
+      "rehearsal_audit_tip": "d2ad529e7d5fbdc9c389b46e24643a66f4e68c9a43e37222ea35fa23c79cafea",
+      "rpc_calls_reserved": 0,
+      "rpc_audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "RESERVED"
+      }
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-G0UIYD/rpc-budget/signer.sqlite",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 0,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 0,
+      "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "provider_policy": {
+        "audit_tip": "4c8c1bcc3ade728f197d999025370da0ed85ea186ae7424aeb6a7c309bb5fa8f",
+        "states": {
+          "solana": {
+            "in_flight": null,
+            "last_start_ms": 1793640401000,
+            "last_event_ms": 1793640401000,
+            "next_allowed_at_ms": 1793640402000,
+            "manual_block": false
+          },
+          "onfinality": {
+            "in_flight": null,
+            "last_start_ms": 1793640402000,
+            "last_event_ms": 1793640402000,
+            "next_allowed_at_ms": 1793640403000,
+            "manual_block": false
+          }
+        }
+      },
+      "scope": null,
+      "transactions_reserved": 0,
+      "unsigned_revisions": 0,
+      "fee_reserved_lamports": "0",
+      "real_signatures": 0,
+      "rehearsal_events": 0,
+      "rehearsal_audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "rpc_calls_reserved": 3,
+      "rpc_audit_tip": "1b74a5a9c3a4baa3ab3a24a90fb90626b9ec599cdae2d6010051322c7334f791",
+      "states": {}
+    },
+    {
+      "path": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-G0UIYD/audit/signer.sqlite",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 1,
+      "audit_tip": "4407dab329e1226e179794b44c8e410f4452833e49eba3eaa22f122c69f7193e",
+      "provider_policy": {
+        "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+        "states": {}
+      },
+      "scope": {
+        "account": "3131313131313131313131313131313131313131313131313131313131313131",
+        "candidate_sha256": "2947a5a875cbfd732b400701f9b7e4e2a9103f7870f8bba6516dfdf1db46aadb",
+        "created_at_ms": 1793640399000,
+        "expires_at_ms": 1793640460000,
+        "policy_sha256": "bc15ee26b9ff8ac83b96aaf5f8e38d2c0a64daf16ba56f0dc88956753d653c01",
+        "run_id": "a91b3eafa2b703d406619752d73c65fd320968c1a37f10fcd6c49991b429a300"
+      },
+      "transactions_reserved": 1,
+      "unsigned_revisions": 1,
+      "fee_reserved_lamports": "10000",
+      "real_signatures": 0,
+      "rehearsal_events": 2,
+      "rehearsal_audit_tip": "7956c062ed8bdbc3ec15af6a98561d63d54c37f97e90865a32fb245207bb6f0e",
+      "rpc_calls_reserved": 0,
+      "rpc_audit_tip": "0000000000000000000000000000000000000000000000000000000000000000",
+      "states": {
+        "a45685271b5591863cbf04ba18477fc88c759f535565d82e78ce1e0ca798551d": "UNKNOWN"
+      }
+    }
+  ],
+  "directory": "/Users/rovik/Documents/setl8-sign/p30-actions/bridge/data/tests-G0UIYD",
+  "operational_key_files_read": 0,
+  "real_authority_signatures": 0,
+  "disposable_memory_crypto_fixture": true,
+  "rpc_requests": 0,
+  "submissions": 0,
+  "candidate_builds_or_imports": 0
+}

@@ -1,0 +1,230 @@
+TAP version 13
+# (node:27212) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: positive unsigned prepare, durable duplicate with fresh observer context, and restart recovery consume one slot only
+ok 1 - positive unsigned prepare, durable duplicate with fresh observer context, and restart recovery consume one slot only
+  ---
+  duration_ms: 119.551291
+  type: 'test'
+  ...
+# Subtest: two post_journal slots enforce Market finality then whole Close; no third or phase action
+ok 2 - two post_journal slots enforce Market finality then whole Close; no third or phase action
+  ---
+  duration_ms: 193.932167
+  type: 'test'
+  ...
+# Subtest: unknown outcome, expired context and different account/run/fence cannot unlock a slot or replacement
+ok 3 - unknown outcome, expired context and different account/run/fence cannot unlock a slot or replacement
+  ---
+  duration_ms: 175.691916
+  type: 'test'
+  ...
+# Subtest: exact deployment, bytes, semantic journal, accounts, trust roles, fees and purpose are independently refused
+ok 4 - exact deployment, bytes, semantic journal, accounts, trust roles, fees and purpose are independently refused
+  ---
+  duration_ms: 7.271167
+  type: 'test'
+  ...
+# Subtest: different operator slots/heights are valid; stale/future evidence, invalid chosen blockhash and source floor are not
+ok 5 - different operator slots/heights are valid; stale/future evidence, invalid chosen blockhash and source floor are not
+  ---
+  duration_ms: 1.603625
+  type: 'test'
+  ...
+# Subtest: strict backend byte mapping rehashes original bytes and wallet packet; ns floors conservatively and fence matches independent golden
+ok 6 - strict backend byte mapping rehashes original bytes and wallet packet; ns floors conservatively and fence matches independent golden
+  ---
+  duration_ms: 4.120917
+  type: 'test'
+  ...
+# Subtest: async fixed-local adapter re-resolves exact trusted wire and rejects changed work; reviewed bootstrap cannot be faked by caller flags
+ok 7 - async fixed-local adapter re-resolves exact trusted wire and rejects changed work; reviewed bootstrap cannot be faked by caller flags
+  ---
+  duration_ms: 1.715292
+  type: 'test'
+  ...
+# Subtest: fixture or unapproved release never reads a key; crypto primitive uses disposable memory-only key and exact bytes
+ok 8 - fixture or unapproved release never reads a key; crypto primitive uses disposable memory-only key and exact bytes
+  ---
+  duration_ms: 115.4605
+  type: 'test'
+  ...
+# Subtest: SQLite atomic crash rollback and concurrent account competition preserve a single reservation
+ok 9 - SQLite atomic crash rollback and concurrent account competition preserve a single reservation
+  ---
+  duration_ms: 308.877208
+  type: 'test'
+  ...
+# Subtest: durable finite read budget survives restart and unreviewed RPC bootstrap performs no network
+ok 10 - durable finite read budget survives restart and unreviewed RPC bootstrap performs no network
+  ---
+  duration_ms: 159.744875
+  type: 'test'
+  ...
+# Subtest: immutable audit/counts reject SQL edits; restart never recycles unknown reservations or creates signatures
+ok 11 - immutable audit/counts reject SQL edits; restart never recycles unknown reservations or creates signatures
+  ---
+  duration_ms: 58.720666
+  type: 'test'
+  ...
+# (node:27213) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: both exact readiness commands remain absent by default and preserve the prepared identity
+ok 12 - both exact readiness commands remain absent by default and preserve the prepared identity
+  ---
+  duration_ms: 3.021084
+  type: 'test'
+  ...
+# Subtest: known pre-grant denial is not performed and never opens a service or crosses release
+ok 13 - known pre-grant denial is not performed and never opens a service or crosses release
+  ---
+  duration_ms: 1.261042
+  type: 'test'
+  ...
+# Subtest: post-release exception reports unknown with original identity and leaves stored packet authoritative
+ok 14 - post-release exception reports unknown with original identity and leaves stored packet authoritative
+  ---
+  duration_ms: 0.629708
+  type: 'test'
+  ...
+# Subtest: result writer failure after release falls back to unknown recovery metadata, never claiming no signature
+ok 15 - result writer failure after release falls back to unknown recovery metadata, never claiming no signature
+  ---
+  duration_ms: 0.51375
+  type: 'test'
+  ...
+# Subtest: reconciliation/output failure remains unknown and exact receipt recovery never re-signs
+ok 16 - reconciliation/output failure remains unknown and exact receipt recovery never re-signs
+  ---
+  duration_ms: 0.121875
+  type: 'test'
+  ...
+# (node:27214) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: DB evidence validates verbatim original bytes, strict refs, hash, kind bounds and UTF8
+ok 17 - DB evidence validates verbatim original bytes, strict refs, hash, kind bounds and UTF8
+  ---
+  duration_ms: 1.593417
+  type: 'test'
+  ...
+# Subtest: original origin authentication awaits both DB-owned genesis responses and rejects substituted asynchronous bytes
+ok 18 - original origin authentication awaits both DB-owned genesis responses and rejects substituted asynchronous bytes
+  ---
+  duration_ms: 0.617458
+  type: 'test'
+  ...
+# Subtest: archived DB response over 3MiB remains verbatim within 6MiB; live parser retains 3MiB cap
+ok 19 - archived DB response over 3MiB remains verbatim within 6MiB; live parser retains 3MiB cap
+  ---
+  duration_ms: 21.325167
+  type: 'test'
+  ...
+# Subtest: verification-only reconstruction preserves exact packet with disposable memory key and rejects configured/wrong message identity
+ok 20 - verification-only reconstruction preserves exact packet with disposable memory key and rejects configured/wrong message identity
+  ---
+  duration_ms: 1.393917
+  type: 'test'
+  ...
+# Subtest: real read-only store recovery after restart returns UNKNOWN without mutating reservations, fences or audit
+ok 21 - real read-only store recovery after restart returns UNKNOWN without mutating reservations, fences or audit
+  ---
+  duration_ms: 157.114042
+  type: 'test'
+  ...
+# Subtest: lost recovery stdout and fresh recovery service preserve original identity and fixture packet without entering release or providers
+ok 22 - lost recovery stdout and fresh recovery service preserve original identity and fixture packet without entering release or providers
+  ---
+  duration_ms: 0.650333
+  type: 'test'
+  ...
+# (node:27215) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unsigned refresh preserves every exact revision, fences obsolete attempts, and retains one slot and fee reservation
+ok 23 - unsigned refresh preserves every exact revision, fences obsolete attempts, and retains one slot and fee reservation
+  ---
+  duration_ms: 224.406334
+  type: 'test'
+  ...
+# Subtest: a simulated durable release-start fences unsigned replacement, and restart conservatively recovers UNKNOWN without key access
+ok 24 - a simulated durable release-start fences unsigned replacement, and restart conservatively recovers UNKNOWN without key access
+  ---
+  duration_ms: 198.920875
+  type: 'test'
+  ...
+# Subtest: fixed first-run nonce and quantity semantics reject allocator drift or a changed durable job during refresh
+ok 25 - fixed first-run nonce and quantity semantics reject allocator drift or a changed durable job during refresh
+  ---
+  duration_ms: 117.200041
+  type: 'test'
+  ...
+# Subtest: detached stage approval binds verbatim bytes and domain with a disposable human key
+ok 26 - detached stage approval binds verbatim bytes and domain with a disposable human key
+  ---
+  duration_ms: 1.047375
+  type: 'test'
+  ...
+# Subtest: committed source evidence may age while publication context stays fresh; waiting for finalized Clock never consumes a job
+ok 27 - committed source evidence may age while publication context stays fresh; waiting for finalized Clock never consumes a job
+  ---
+  duration_ms: 109.113125
+  type: 'test'
+  ...
+# Subtest: real dev6 typed instruction validator preserves serialized bytes and journal hash; ABI fixture is never a signable A1 job
+ok 28 - real dev6 typed instruction validator preserves serialized bytes and journal hash; ABI fixture is never a signable A1 job
+  ---
+  duration_ms: 48.034458
+  type: 'test'
+  ...
+# (node:27216) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: strict RPC parser preserves u64 and decimal lexemes without rounding; rejects duplicate/UTF8/depth/trailing data
+ok 29 - strict RPC parser preserves u64 and decimal lexemes without rounding; rejects duplicate/UTF8/depth/trailing data
+  ---
+  duration_ms: 1.009084
+  type: 'test'
+  ...
+# Subtest: full historical two-image captures fit measured cap and pass strict lossless parser and exact image/link checks
+ok 30 - full historical two-image captures fit measured cap and pass strict lossless parser and exact image/link checks
+  ---
+  duration_ms: 17.857917
+  type: 'test'
+  ...
+# Subtest: per-operator requests serialize and pace starts; independent operators may be in flight concurrently
+ok 31 - per-operator requests serialize and pace starts; independent operators may be in flight concurrently
+  ---
+  duration_ms: 294.9195
+  type: 'test'
+  ...
+# Subtest: 403/429 preserve status headers Retry-After and full body, and manual denial survives new jobs/restarts
+ok 32 - 403/429 preserve status headers Retry-After and full body, and manual denial survives new jobs/restarts
+  ---
+  duration_ms: 250.314375
+  type: 'test'
+  ...
+# Subtest: 503 Retry-After and transport failures record bounded persistent backoff with no automatic retry
+ok 33 - 503 Retry-After and transport failures record bounded persistent backoff with no automatic retry
+  ---
+  duration_ms: 183.250083
+  type: 'test'
+  ...
+# Subtest: duplicate JSON, invalid UTF8 and over-cap bodies preserve bounded error evidence and never become chain observations
+ok 34 - duplicate JSON, invalid UTF8 and over-cap bodies preserve bounded error evidence and never become chain observations
+  ---
+  duration_ms: 266.513375
+  type: 'test'
+  ...
+# Subtest: unknown in-flight reservation survives process exit and fences a second signer process
+ok 35 - unknown in-flight reservation survives process exit and fences a second signer process
+  ---
+  duration_ms: 147.075875
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1286.917959

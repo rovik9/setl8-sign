@@ -1,0 +1,16 @@
+{
+  "candidate_sha256": "ac7067ccd66c3462456c7daaf6e357c81ef086dec9ad761fd6a564d00bec62db",
+  "candidate_review_sha256": "2a505c8c54ff93ffb2710804b0a7c1a770c186de2a7238906804c45a98827ad0",
+  "backend_profile_sha256": "646e436194addcde2bc76d03218f05bf772fd6db6037b7d5c6ebc4e649d5e7fe",
+  "backend_executable": "/Users/rovik/Documents/setl8-back/.local/devnet-staged-build-20261104/setl8-gateway-003baddd6ebd9ebf789594cb637950e38a954efb7ae8b0ef0ced451339a00296",
+  "backend_executable_sha256": "003baddd6ebd9ebf789594cb637950e38a954efb7ae8b0ef0ced451339a00296",
+  "backend_source_id": "setl8-back-devnet-owner-v1",
+  "solana_source_id": "solana-devnet-finalized-v1",
+  "onfinality_source_id": "onfinality-devnet-finalized-v1",
+  "solana_rpc_url": "https://api.devnet.solana.com/",
+  "onfinality_rpc_url": "https://solana-devnet.api.onfinality.io/public",
+  "observation_plan_sha256": null,
+  "human_approval_public_key_hex": "70be962a8d1b9a1f0994f09aee6012e2df212924db53f9cfb526301af5b10a9b",
+  "custody_config_sha256": "2ade0006715c1cc8b6e5a8260d9796cd3af489ff7bb85c83d74fd7941ad3f688",
+  "notes": "Static public bootstrap reviewed against backend provisioning artifact 238020255e43ab17b0b63623628b551beff70e1e069a7db155d642906a5e8756. Run observation and custody config pins remain absent. Public pins confer no acquisition or signing authority."
+}

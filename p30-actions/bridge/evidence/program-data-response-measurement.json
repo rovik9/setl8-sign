@@ -1,0 +1,45 @@
+{
+  "historical_not_fresh": true,
+  "cap_bytes": 3145728,
+  "max_combined_historical_bytes": 1871547,
+  "headroom_bytes": 1274181,
+  "source_directory": "/Users/rovik/Documents/setl8-back/.local/p30-acquisition/run-1793503578075041000",
+  "rows": [
+    {
+      "name": "05-solana_public_devnet-getMultipleAccounts",
+      "bytes": 1871547,
+      "sha256": "e334fa2b7eeec2c510d954bc2527b4268387198fcb191d23f9b38cf0ae72c5e5",
+      "account_count": 20,
+      "program_data": [
+        {
+          "address": "3yb1VTr3Vnkesw1KZpv7ix74doyXEow373AxWR5inxF5",
+          "bytes": 862749,
+          "image_sha256": "03b0333240a531af718f297d803d512efaf2cb5cd1edf21712e0734e179343ee"
+        },
+        {
+          "address": "AkTjG81Ky68b7S1EcvoC1vpBcysUAjRkzHxv8pBypRVb",
+          "bytes": 535757,
+          "image_sha256": "ef6bbe719c466006795c43eb1cf708a9e1fec42c92b4e29e7c66a9bf61a0f15c"
+        }
+      ]
+    },
+    {
+      "name": "06-onfinality_public_devnet-getMultipleAccounts",
+      "bytes": 1871540,
+      "sha256": "bf5f8a7a27edf6c14651e7c704d8742d95e64bcd4158978c075d3b3d80457ec0",
+      "account_count": 20,
+      "program_data": [
+        {
+          "address": "3yb1VTr3Vnkesw1KZpv7ix74doyXEow373AxWR5inxF5",
+          "bytes": 862749,
+          "image_sha256": "03b0333240a531af718f297d803d512efaf2cb5cd1edf21712e0734e179343ee"
+        },
+        {
+          "address": "AkTjG81Ky68b7S1EcvoC1vpBcysUAjRkzHxv8pBypRVb",
+          "bytes": 535757,
+          "image_sha256": "ef6bbe719c466006795c43eb1cf708a9e1fec42c92b4e29e7c66a9bf61a0f15c"
+        }
+      ]
+    }
+  ]
+}

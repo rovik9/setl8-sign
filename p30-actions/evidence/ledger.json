@@ -1,0 +1,24 @@
+{
+  "review": {
+    "integrity": "ok",
+    "mode": "operational",
+    "decisions": 1,
+    "fixture_signatures": 0,
+    "admission": "open",
+    "audit_sequence": 4,
+    "audit_tip": "cd9b83dc86249bfd32d6268fbd35dc48479de7ae7732c9c5d9a611aeb6e48120"
+  },
+  "existing_operational": {
+    "integrity": "ok",
+    "mode": "operational",
+    "decisions": 1,
+    "fixture_signatures": 0,
+    "admission": "open",
+    "audit_sequence": 1,
+    "audit_tip": "5ed660105f107fc585e25cc9c93f8eee8735c9b0d0d2b6c7ba0d7de2011ea19a"
+  },
+  "message_sha256": "e99e929e5a81a7ed5366aa590303f3e6cc07ada2938a1c29d14bf2918eca7ee0",
+  "policy_sha256": "65ece33d0a0083bf916f8ef3c9b7f27d58e31e7357e613a7dd1d26a3fbccdc02",
+  "context_sha256": "383efad780bc744dccd40cbe78c6fec2ed7e645facf047e446d1402ebc02562f",
+  "signature": null
+}

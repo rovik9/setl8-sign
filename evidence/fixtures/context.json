@@ -1,0 +1,63 @@
+{
+  "kind": "synthetic-fixture-v1",
+  "run_id": "a6844377-fbe7-46d7-82ca-c097221c9b15",
+  "profile": {
+    "interface_id": "setl8-sdk-dev-v1",
+    "sdk_version": "0.1.0-dev.4",
+    "runtime": "2c70883ac805f02844530cab5989a98f769ef73e",
+    "genesis_hash": "aeaf05e3413329d9d235d7d311b07367eae76eb8e2e258f76b9bc183478bdf32",
+    "cluster": "localnet",
+    "lev_program": "9NAdnJ7ySQqPYuPKu6d6wCbcaHHMnzwFT6xEcRfXX2a7",
+    "vault_program": "2Z6WNsj4hNhKhmK9Cj3sXV5San9VYhh8gwtyvBfpP6ft",
+    "sdk_evidence_hash": "8f4f035f431dd384df779969980be99ae8176baa94c25b42767a810601d6bd4e"
+  },
+  "origin": {
+    "account": "8f1b27d32a80575f6997ec226ac3a4d91c78ba1154d5a9241234bbd08b1100b2",
+    "evaluator": "60ac44f2f978a46db33247feb3afec877a85a1a986d8c06be644f2a4495833f3",
+    "trader": "6dcd185c480df9c84490a3e1fb9b27c8614dbb19e803a00f0aab47448efd3a3d",
+    "challenge_id": "1",
+    "ruleset_version": 1,
+    "configuration_sha256": "a2cfb5fa20c0cac3a81607f48724f628a0b42a9e566502e69c4b25abb7e556cc",
+    "provenance": "fixture:a6844377-fbe7-46d7-82ca-c097221c9b15"
+  },
+  "job": {
+    "kind": "PostJournal",
+    "reason": null,
+    "payload_hex": "0100000000000000bf911c58d7ced8bb9647252279948a33baab7449f47d85410c58da16b850938401000000020003000100000000000000010000000000000000000000",
+    "markets": [
+      3
+    ],
+    "cu_limit": "271000",
+    "format": "legacy",
+    "ending_sequence": "1",
+    "ending_hash": "6876908ee1e59a65fc5b3ba5777937e8a161cf7fb11309d78096764ac32997d5"
+  },
+  "chain": {
+    "sequence": "0",
+    "previous_hash": "bf911c58d7ced8bb9647252279948a33baab7449f47d85410c58da16b8509384",
+    "blockhash": "a117529c8d5d69c84c60df1bb31ecccf709251d61b765c34bc3fc279f1d109b7",
+    "current_height": "1",
+    "last_valid_block_height": "100",
+    "observed_at_ms": 1792960263494,
+    "valid_until_ms": 1792960323494,
+    "provenance": "fixture:a6844377-fbe7-46d7-82ca-c097221c9b15"
+  },
+  "fence": {
+    "backend_instance": "fixture-a6844377-fbe7-46d7-82ca-c097221c9b15",
+    "account": "8f1b27d32a80575f6997ec226ac3a4d91c78ba1154d5a9241234bbd08b1100b2",
+    "work_id": "1",
+    "attempt_id": "1",
+    "lease_epoch": "1",
+    "holder": "fixture-publisher",
+    "message_sha256": "c015f04c49153293e5deb9cad469966e25ac914e378dc33e3d027dec66e35204",
+    "expires_ms": 1792960323494,
+    "provenance": "fixture:a6844377-fbe7-46d7-82ca-c097221c9b15"
+  },
+  "fee": {
+    "priority_micro_lamports": null,
+    "base_fee_lamports": "5000",
+    "max_priority_fee_lamports": "1000000",
+    "max_total_fee_lamports": "1005000"
+  },
+  "lookups": []
+}

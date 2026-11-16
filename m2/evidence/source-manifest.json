@@ -1,0 +1,15 @@
+{
+  "scope": "M2 tested fixture bridge; no production authority",
+  "files": {
+    ".gitignore": "190896e8ee03dda16e9276c6bb02ef9df484f9b13eaca2bf48e357204c32689a",
+    "guard.mjs": "994c7f6d20e1c8239d26fe48cea5af617ad200fc6d0dcd7cc565bddb531df64f",
+    "bridge.mjs": "d9bf38d173bf7fe270e0a2ec3393e5afa89c280c390dcec6745e4d45797d36b7",
+    "bridge.test.mjs": "44cefcb83d1a43524294d14b6d8dbe38b18ed641ccbea0e783c845fa1cb82369",
+    "check.mjs": "47562c023deb4770c4eaafab60e4c9e549c72e62e392cec36afd1dbaeda3da4a",
+    "dependency-evidence.json": "f18b6dc8b6a289f3e3362fc2ee23d23213f0313fecf5235f3f5eb1a7a9dfe1bd",
+    "rust/Cargo.toml": "d81ae4ab85997f381ae681062861f777564ea514ef450a8795e4dc25ca09ff32",
+    "rust/Cargo.lock": "dfd9bf3af696f417841bcc288e2ac95fea8dfb02fe1a32ee33112a51a78010b0",
+    "rust/rust-toolchain.toml": "474342a18df37f923f59df43b1b90e6c0b0d6758612462bbc0dadbe37fe2cadf",
+    "rust/src/main.rs": "18324c6292f1f61f15c18159fedc8f5eb759f2320c5b8374c3286e1f978a96ec"
+  }
+}

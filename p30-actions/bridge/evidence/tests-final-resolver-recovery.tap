@@ -1,0 +1,168 @@
+TAP version 13
+# (node:26734) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: positive unsigned prepare, durable duplicate with fresh observer context, and restart recovery consume one slot only
+ok 1 - positive unsigned prepare, durable duplicate with fresh observer context, and restart recovery consume one slot only
+  ---
+  duration_ms: 97.799875
+  type: 'test'
+  ...
+# Subtest: two post_journal slots enforce Market finality then whole Close; no third or phase action
+ok 2 - two post_journal slots enforce Market finality then whole Close; no third or phase action
+  ---
+  duration_ms: 126.016584
+  type: 'test'
+  ...
+# Subtest: unknown outcome, expired context and different account/run/fence cannot unlock a slot or replacement
+ok 3 - unknown outcome, expired context and different account/run/fence cannot unlock a slot or replacement
+  ---
+  duration_ms: 118.146167
+  type: 'test'
+  ...
+# Subtest: exact deployment, bytes, semantic journal, accounts, trust roles, fees and purpose are independently refused
+ok 4 - exact deployment, bytes, semantic journal, accounts, trust roles, fees and purpose are independently refused
+  ---
+  duration_ms: 8.158916
+  type: 'test'
+  ...
+# Subtest: different operator slots/heights are valid; stale/future evidence, invalid chosen blockhash and source floor are not
+ok 5 - different operator slots/heights are valid; stale/future evidence, invalid chosen blockhash and source floor are not
+  ---
+  duration_ms: 1.647667
+  type: 'test'
+  ...
+# Subtest: strict backend byte mapping rehashes original bytes and wallet packet; ns floors conservatively and fence matches independent golden
+ok 6 - strict backend byte mapping rehashes original bytes and wallet packet; ns floors conservatively and fence matches independent golden
+  ---
+  duration_ms: 4.0635
+  type: 'test'
+  ...
+# Subtest: async fixed-local adapter re-resolves exact trusted wire and rejects changed work; reviewed bootstrap cannot be faked by caller flags
+ok 7 - async fixed-local adapter re-resolves exact trusted wire and rejects changed work; reviewed bootstrap cannot be faked by caller flags
+  ---
+  duration_ms: 1.583208
+  type: 'test'
+  ...
+# Subtest: fixture or unapproved release never reads a key; crypto primitive uses disposable memory-only key and exact bytes
+ok 8 - fixture or unapproved release never reads a key; crypto primitive uses disposable memory-only key and exact bytes
+  ---
+  duration_ms: 56.671416
+  type: 'test'
+  ...
+# Subtest: SQLite atomic crash rollback and concurrent account competition preserve a single reservation
+ok 9 - SQLite atomic crash rollback and concurrent account competition preserve a single reservation
+  ---
+  duration_ms: 223.567709
+  type: 'test'
+  ...
+# Subtest: durable finite read budget survives restart and unreviewed RPC bootstrap performs no network
+ok 10 - durable finite read budget survives restart and unreviewed RPC bootstrap performs no network
+  ---
+  duration_ms: 100.278083
+  type: 'test'
+  ...
+# Subtest: immutable audit/counts reject SQL edits; restart never recycles unknown reservations or creates signatures
+ok 11 - immutable audit/counts reject SQL edits; restart never recycles unknown reservations or creates signatures
+  ---
+  duration_ms: 56.776041
+  type: 'test'
+  ...
+# (node:26735) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: known pre-grant denial is not performed and never opens a service or crosses release
+ok 12 - known pre-grant denial is not performed and never opens a service or crosses release
+  ---
+  duration_ms: 2.340541
+  type: 'test'
+  ...
+# Subtest: post-release exception reports unknown with original identity and leaves stored packet authoritative
+ok 13 - post-release exception reports unknown with original identity and leaves stored packet authoritative
+  ---
+  duration_ms: 1.079334
+  type: 'test'
+  ...
+# Subtest: result writer failure after release falls back to unknown recovery metadata, never claiming no signature
+ok 14 - result writer failure after release falls back to unknown recovery metadata, never claiming no signature
+  ---
+  duration_ms: 0.92225
+  type: 'test'
+  ...
+# Subtest: reconciliation/output failure remains unknown and exact receipt recovery never re-signs
+ok 15 - reconciliation/output failure remains unknown and exact receipt recovery never re-signs
+  ---
+  duration_ms: 0.132875
+  type: 'test'
+  ...
+# (node:26736) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: DB evidence validates verbatim original bytes, strict refs, hash, kind bounds and UTF8
+ok 16 - DB evidence validates verbatim original bytes, strict refs, hash, kind bounds and UTF8
+  ---
+  duration_ms: 0.719334
+  type: 'test'
+  ...
+# Subtest: archived DB response over 3MiB remains verbatim within 6MiB; live parser retains 3MiB cap
+ok 17 - archived DB response over 3MiB remains verbatim within 6MiB; live parser retains 3MiB cap
+  ---
+  duration_ms: 21.701833
+  type: 'test'
+  ...
+# Subtest: verification-only reconstruction preserves exact packet with disposable memory key and rejects configured/wrong message identity
+ok 18 - verification-only reconstruction preserves exact packet with disposable memory key and rejects configured/wrong message identity
+  ---
+  duration_ms: 1.347834
+  type: 'test'
+  ...
+# Subtest: real read-only store recovery after restart returns UNKNOWN without mutating reservations, fences or audit
+ok 19 - real read-only store recovery after restart returns UNKNOWN without mutating reservations, fences or audit
+  ---
+  duration_ms: 89.366042
+  type: 'test'
+  ...
+# Subtest: lost recovery stdout and fresh recovery service preserve original identity and fixture packet without entering release or providers
+ok 20 - lost recovery stdout and fresh recovery service preserve original identity and fixture packet without entering release or providers
+  ---
+  duration_ms: 0.610584
+  type: 'test'
+  ...
+# (node:26737) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: unsigned refresh preserves every exact revision, fences obsolete attempts, and retains one slot and fee reservation
+ok 21 - unsigned refresh preserves every exact revision, fences obsolete attempts, and retains one slot and fee reservation
+  ---
+  duration_ms: 160.511917
+  type: 'test'
+  ...
+# Subtest: a simulated durable release-start fences unsigned replacement, and restart conservatively recovers UNKNOWN without key access
+ok 22 - a simulated durable release-start fences unsigned replacement, and restart conservatively recovers UNKNOWN without key access
+  ---
+  duration_ms: 107.078583
+  type: 'test'
+  ...
+# Subtest: fixed first-run nonce and quantity semantics reject allocator drift or a changed durable job during refresh
+ok 23 - fixed first-run nonce and quantity semantics reject allocator drift or a changed durable job during refresh
+  ---
+  duration_ms: 67.329167
+  type: 'test'
+  ...
+# Subtest: committed source evidence may age while publication context stays fresh; waiting for finalized Clock never consumes a job
+ok 24 - committed source evidence may age while publication context stays fresh; waiting for finalized Clock never consumes a job
+  ---
+  duration_ms: 64.58225
+  type: 'test'
+  ...
+# Subtest: real dev6 typed instruction validator preserves serialized bytes and journal hash; ABI fixture is never a signable A1 job
+ok 25 - real dev6 typed instruction validator preserves serialized bytes and journal hash; ABI fixture is never a signable A1 job
+  ---
+  duration_ms: 48.192709
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 926.988875

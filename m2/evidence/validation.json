@@ -1,0 +1,39 @@
+{
+  "version": "setl8-sign-m2-validation-v1",
+  "local_date": "2026-10-26",
+  "timezone": "Asia/Kolkata",
+  "command": "node m2/check.mjs",
+  "synthetic": true,
+  "rust_unit_tests": 3,
+  "node_test_groups": 5,
+  "node_passed": 5,
+  "node_failed": 0,
+  "rust_produced_signed_cases": 18,
+  "main_matrix_rejection_checks": 171,
+  "rust_signature_hash_checks": 55,
+  "large_priority_fee_rejection": true,
+  "unchanged_m1_files": 42,
+  "m1_suite_rerun": false,
+  "backend_reference_files_checked": 36,
+  "sdk_source_dist_files_checked": 51,
+  "build": {
+    "synthetic": true,
+    "rustc": "rustc 1.94.0 (4a4ef493e 2026-03-02)",
+    "dependency_evidence_sha256": "0c153bfa894b7f17ce9e6506b4222761738dc5d7718a4adb255ea26b1886c482",
+    "rust_inputs": {
+      "rust/Cargo.toml": "d81ae4ab85997f381ae681062861f777564ea514ef450a8795e4dc25ca09ff32",
+      "rust/Cargo.lock": "dfd9bf3af696f417841bcc288e2ac95fea8dfb02fe1a32ee33112a51a78010b0",
+      "rust/rust-toolchain.toml": "474342a18df37f923f59df43b1b90e6c0b0d6758612462bbc0dadbe37fe2cadf",
+      "rust/src/main.rs": "18324c6292f1f61f15c18159fedc8f5eb759f2320c5b8374c3286e1f978a96ec"
+    },
+    "binary_sha256": "be0eb75fce3f22e4d200ef2ad24c52c3e2312a12ac19518fb3967197fd11fd2c",
+    "build_bytes": 140615192,
+    "max_build_bytes": 536870912,
+    "cargo": "locked offline; target directory confined to m2/rust/target"
+  },
+  "results": "latest-run.json",
+  "exact_byte_reopen": "reopened-rust-verification.json",
+  "operational_signatures": 0,
+  "actual_chain_observations": 0,
+  "passed": true
+}

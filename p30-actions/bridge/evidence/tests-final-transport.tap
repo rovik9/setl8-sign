@@ -1,0 +1,54 @@
+TAP version 13
+# (node:18034) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: strict RPC parser preserves u64 and decimal lexemes without rounding; rejects duplicate/UTF8/depth/trailing data
+ok 1 - strict RPC parser preserves u64 and decimal lexemes without rounding; rejects duplicate/UTF8/depth/trailing data
+  ---
+  duration_ms: 0.988125
+  type: 'test'
+  ...
+# Subtest: full historical two-image captures fit measured cap and pass strict lossless parser and exact image/link checks
+ok 2 - full historical two-image captures fit measured cap and pass strict lossless parser and exact image/link checks
+  ---
+  duration_ms: 20.569166
+  type: 'test'
+  ...
+# Subtest: per-operator requests serialize and pace starts; independent operators may be in flight concurrently
+ok 3 - per-operator requests serialize and pace starts; independent operators may be in flight concurrently
+  ---
+  duration_ms: 112.573375
+  type: 'test'
+  ...
+# Subtest: 403/429 preserve status headers Retry-After and full body, and manual denial survives new jobs/restarts
+ok 4 - 403/429 preserve status headers Retry-After and full body, and manual denial survives new jobs/restarts
+  ---
+  duration_ms: 107.031875
+  type: 'test'
+  ...
+# Subtest: 503 Retry-After and transport failures record bounded persistent backoff with no automatic retry
+ok 5 - 503 Retry-After and transport failures record bounded persistent backoff with no automatic retry
+  ---
+  duration_ms: 111.17075
+  type: 'test'
+  ...
+# Subtest: duplicate JSON, invalid UTF8 and over-cap bodies preserve bounded error evidence and never become chain observations
+ok 6 - duplicate JSON, invalid UTF8 and over-cap bodies preserve bounded error evidence and never become chain observations
+  ---
+  duration_ms: 208.724
+  type: 'test'
+  ...
+# Subtest: unknown in-flight reservation survives process exit and fences a second signer process
+ok 7 - unknown in-flight reservation survives process exit and fences a second signer process
+  ---
+  duration_ms: 122.197042
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 803.583541

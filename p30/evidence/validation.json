@@ -1,0 +1,24 @@
+{
+  "scope": "P30 signer authority-boundary readiness",
+  "passed": true,
+  "node": "22.23.2",
+  "command": "node p30/check.mjs",
+  "test_groups": 6,
+  "failed": 0,
+  "observations": 18,
+  "synthetic": true,
+  "fixture_signatures_created": 0,
+  "operational_signatures_created": 0,
+  "rust_rebuilds": 0,
+  "m1_full_suite_reruns": 0,
+  "m2_campaign_reruns": 0,
+  "preservation": {
+    "unchanged": true,
+    "files": 105
+  },
+  "public_reference_sha256": "2ef714ffc5ccb2c41d24f49f17c3f99d678204b1198bcfebc280c66814ce1222",
+  "source_sha256": {
+    "authority-boundary.test.mjs": "b1dabbf0e8432b49aba2894c3b47d5352e7e68c88665a0072ae6127850876211",
+    "check.mjs": "f95c0fe7abe697a58ebfda691db493e6268ef16357367a6349dbdb6260bb6168"
+  }
+}

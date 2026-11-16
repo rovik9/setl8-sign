@@ -1,0 +1,22 @@
+node_modules/
+data/
+fixture-data/
+test/.tmp/
+evidence/fixture-run/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+target/
+dist/
+.env*
+!.env.example
+*.pem
+*-keypair.json
+id.json
+__pycache__/
+.DS_Store
+graphify-out/
+# local scratch directories and terminal leftovers
+.origin-review-*/
+.warp-*

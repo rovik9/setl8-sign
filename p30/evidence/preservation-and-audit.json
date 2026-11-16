@@ -1,0 +1,134 @@
+{
+  "preservation": {
+    "files": 105,
+    "unchanged": true,
+    "manifest_sha256": "5f7b2a35515bf8e3cf61019731926a4797483db9d703ef6d07e466762295c073"
+  },
+  "audited_stores": [
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-1",
+      "integrity": "ok",
+      "mode": "fixture",
+      "decisions": 0,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 0,
+      "audit_tip": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-1/operational",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 1,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 1,
+      "audit_tip": "c1121539f9977f479b6f9fa1214b0cbffef7feccfd50b701c379f7d1484ca157"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-2",
+      "integrity": "ok",
+      "mode": "fixture",
+      "decisions": 4,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 4,
+      "audit_tip": "e31af3afa4e28e7b3800ac223d7dff6f6fc5670eb6d2d3193183c760146a751e"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-2/operational",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 4,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 4,
+      "audit_tip": "91c6e7de7a9fed7275e007c23baddd6ef222234deed02eb6f400f522b5d6915d"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-3",
+      "integrity": "ok",
+      "mode": "fixture",
+      "decisions": 2,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 2,
+      "audit_tip": "010d6fe1c830eabda6728c1df9bfb27e43b3708345d176b563b1d35df905c93e"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-3/operational",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 2,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 2,
+      "audit_tip": "d6f6701f3054b812d982c001559d7bfaf45a1a5d6a4f0d58257dc4aaa44419b7"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-4",
+      "integrity": "ok",
+      "mode": "fixture",
+      "decisions": 3,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 3,
+      "audit_tip": "fb670af3039c1073578231a36fd5e05fa24c682342d78e7b5a4a7b1c75b2b5ce"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-4/operational",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 3,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 3,
+      "audit_tip": "43a6e618972373113ae05007bceeacd20abc28d8314ae6b4ffc89487edeefdcd"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-5",
+      "integrity": "ok",
+      "mode": "fixture",
+      "decisions": 3,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 3,
+      "audit_tip": "f0e60471b5fb25932c4c5a3b19ed89d9df16314a1615a9aa044710eec9fa2c17"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-5/operational",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 4,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 4,
+      "audit_tip": "302768898d162dac1a6a475c678ef0580b021b8af60ad8f717f46e6153c8782c"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-6",
+      "integrity": "ok",
+      "mode": "fixture",
+      "decisions": 4,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 4,
+      "audit_tip": "a3fc8ae8748572fd0a44154b471cbb34ada780c34cebbc1048d37182cfd69855"
+    },
+    {
+      "directory": "/Users/rovik/Documents/setl8-sign/p30/data/boundaries-UczaDR/group-6/operational",
+      "integrity": "ok",
+      "mode": "operational",
+      "decisions": 5,
+      "fixture_signatures": 0,
+      "admission": "open",
+      "audit_sequence": 5,
+      "audit_tip": "7561674a78f237aa73adeb0a109e3bc4b521b068149180504cba6608ef5c68a3"
+    }
+  ],
+  "fixture_decisions": 16,
+  "operational_decisions": 19,
+  "signing_started_events": 0,
+  "signatures": 0,
+  "regression_results_sha256": "56b986229bf4c5b6857974d05553eb4515d627250f85de2b8ca9d4e750e1f84f"
+}
